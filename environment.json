@@ -1,0 +1,13 @@
+{
+  "Python": "3.13.7",
+  "packages": {
+    "matplotlib": "3.10.8",
+    "pillow": "12.1.1",
+    "PyMuPDF": "2.1",
+    "jsonschema": "4.26.0",
+    "python-docx": "1.2.0",
+    "requests": "2.33.0",
+    "reportlab": "5.1.0"
+  },
+  "PDF_renderer": "LibreOffice 26.2.7.3; installation required, no private executable path packaged"
+}

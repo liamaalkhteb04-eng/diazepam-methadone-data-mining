@@ -1,0 +1,22 @@
+{
+  "historical_model_ID": "solar-pro4-260806",
+  "historical_settings": {
+    "temperature": 0.2,
+    "max_tokens": 11000,
+    "n": 1,
+    "reasoning_effort": "none",
+    "stream": false
+  },
+  "historical_original_request_SHA256": "1e19486d21c59a9b522480e14df96f9f136789f301457f0ecfdabc23c2c5e91a",
+  "actual_read_system_prompt": "skill/r10/Solar_prompt.txt",
+  "actual_read_user_rule": "skill/r10/작성규칙.md",
+  "actual_system_prompt_sha256": "96f642060b438ea70e4ea1b0fcfd4658daeab4a1e839bd614acd3b2f8cf53fdc",
+  "actual_user_rule_sha256": "96f642060b438ea70e4ea1b0fcfd4658daeab4a1e839bd614acd3b2f8cf53fdc",
+  "historical_final_independent_runs_20261130": 2,
+  "latest_revision_API_requests_20261202": 1,
+  "API_requests_during_public_packaging": 0,
+  "original_full_request_publicly_included": false,
+  "public_input_is_redacted_copy_not_original_request": true,
+  "original_report_PDF_SHA256": "689982bfec3d443c0b6c6f194f5b16fbfe0cbb46aca04f35397770568d2a5091",
+  "original_report_DOCX_SHA256": "0a5fecbb6234d0d389108f2fbcb24c268fa91fea83dcf9f86bff6ac4f0a0152e"
+}

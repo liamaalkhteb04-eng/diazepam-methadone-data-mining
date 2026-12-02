@@ -1,0 +1,4 @@
+﻿category,English_label,pairs,denominator_pairs,percent,percent_display,criterion
+both_zero,Zero under both A and B,173,253,68.3794466403162,68.38,A_exact = B_exact = 0
+equal_positive,Equal positive scores,13,253,5.138339920948616,5.14,A_exact = B_exact > 0
+score_changed,Score changed,67,253,26.48221343873518,26.48,A_exact != B_exact

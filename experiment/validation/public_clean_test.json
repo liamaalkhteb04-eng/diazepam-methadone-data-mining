@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "clean_folder_only": true,
+  "derived_outputs_not_copied": true,
+  "original_and_local_source_access_blocked": true,
+  "Python_network_blocked": true,
+  "new_Solar_calls": 0,
+  "commands": [
+    {
+      "command": "python -B experiment/reproduce.py",
+      "returncode": 0
+    },
+    {
+      "command": "python -B experiment/assemble_report.py --version v1 --output report/rebuilt",
+      "returncode": 0
+    },
+    {
+      "command": "python -B experiment/assemble_public_input.py",
+      "returncode": 0
+    }
+  ],
+  "pages": 8,
+  "page6_figure4_and_psychiatric_cases_reproduced": true,
+  "all_pages_equal_to_unchanged_final_report": [
+    {
+      "page": 1,
+      "text_equal": true,
+      "pixels_equal": true
+    },
+    {
+      "page": 2,
+      "text_equal": true,
+      "pixels_equal": true
+    },
+    {
+      "page": 3,
+      "text_equal": true,
+      "pixels_equal": true
+    },
+    {
+      "page": 4,
+      "text_equal": true,
+      "pixels_equal": true
+    },
+    {
+      "page": 5,
+      "text_equal": true,
+      "pixels_equal": true
+    },
+    {
+      "page": 6,
+      "text_equal": true,
+      "pixels_equal": true
+    },
+    {
+      "page": 7,
+      "text_equal": true,
+      "pixels_equal": true
+    },
+    {
+      "page": 8,
+      "text_equal": true,
+      "pixels_equal": true
+    }
+  ]
+}

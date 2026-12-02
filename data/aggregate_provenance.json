@@ -1,0 +1,11 @@
+{
+  "kind": "PUBLIC_COPY_OF_VERIFIED_AGGREGATES",
+  "source_workbook_included": false,
+  "original_course_rows": 373,
+  "original_unique_CIDs": 320,
+  "original_linked_CID_rows": 243,
+  "raw_inventory_recomputed": false,
+  "table1_frozen_rows": "data/reported/Table1_database_extraction.csv",
+  "table1_scope": "Inventory and original DB-extraction counts are saved verified aggregates; they are not recalculated from an omitted course workbook. Eligible A59/B62, common23, all253pair scores are recalculated from the public target sets.",
+  "derived_summary_origin": "Prior local r13 source-checked analysis; underlying raw documents remain local and are not publicly distributed."
+}

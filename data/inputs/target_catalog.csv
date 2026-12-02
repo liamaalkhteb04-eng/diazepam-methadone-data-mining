@@ -1,0 +1,73 @@
+﻿target_id,target_name,target_type,source_url,retrieved_at
+CHEMBL1075138,Tyrosyl-DNA phosphodiesterase 1,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL1075138.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL1075319,Transient receptor potential cation channel subfamily M member 8,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL1075319.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL1293235,Prelamin-A/C,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL1293235.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL1833,5-hydroxytryptamine receptor 2B,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL1833.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL1850,D(1B) dopamine receptor,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL1850.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL1867,Alpha-2A adrenergic receptor,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL1867.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL1893,Synaptic vesicular amine transporter,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL1893.json,2026-11-22T02:52:02.514313+00:00;2026-11-22T02:53:02.141109+00:00
+CHEMBL1898,5-hydroxytryptamine receptor 1B,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL1898.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL1907604,Glutamate NMDA receptor; GRIN1/GRIN2A,PROTEIN COMPLEX,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL1907604.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL1916,Alpha-2C adrenergic receptor,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL1916.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL1942,Alpha-2B adrenergic receptor,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL1942.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL1962,Gamma-aminobutyric acid receptor subunit alpha-1,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL1962.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL1963,Thyrotropin receptor,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL1963.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL1983,5-hydroxytryptamine receptor 1D,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL1983.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL2056,D(1A) dopamine receptor,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL2056.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL208,Progesterone receptor,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL208.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL2093872,GABA-A receptor; anion channel,PROTEIN COMPLEX GROUP,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL2093872.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL2094120,GABA-A receptor; alpha-3/beta-3/gamma-2,PROTEIN COMPLEX,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL2094120.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL2094121,GABA-A receptor; alpha-1/beta-3/gamma-2,PROTEIN COMPLEX,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL2094121.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL2094122,GABA-A receptor; alpha-5/beta-3/gamma-2,PROTEIN COMPLEX,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL2094122.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL2094124,Glutamate [NMDA] receptor,PROTEIN COMPLEX GROUP,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL2094124.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL2094130,GABA-A receptor; alpha-2/beta-3/gamma-2,PROTEIN COMPLEX,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL2094130.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL2095149,Opioid receptors; mu & delta,SELECTIVITY GROUP,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL2095149.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL2095172,GABA-A receptor; alpha-1/beta-2/gamma-2,PROTEIN COMPLEX,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL2095172.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL2095181,Opioid receptors; mu/kappa/delta,PROTEIN FAMILY,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL2095181.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL2096981,Cannabinoid receptor,PROTEIN FAMILY,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL2096981.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL210,Beta-2 adrenergic receptor,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL210.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL2111339,GABA A receptor alpha-3/beta-2/gamma-2,PROTEIN COMPLEX,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL2111339.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL2111392,GABA A receptor alpha-1/beta-1/gamma-2,PROTEIN COMPLEX,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL2111392.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL2111413,GABA A receptor alpha-2/beta-2/gamma-2,PROTEIN COMPLEX,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL2111413.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL2111463,GABA-B receptor,PROTEIN COMPLEX,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL2111463.json,2026-11-22T02:52:58.114709+00:00;2026-11-22T02:53:02.141109+00:00
+CHEMBL213,Beta-1 adrenergic receptor,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL213.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL214,5-hydroxytryptamine receptor 1A,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL214.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL216,Muscarinic acetylcholine receptor M1,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL216.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL217,D(2) dopamine receptor,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL217.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL218,Cannabinoid receptor 1,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL218.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL2182,5-hydroxytryptamine receptor 1E,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL2182.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL219,D(4) dopamine receptor,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL219.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL222,Sodium-dependent noradrenaline transporter,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL222.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL224,5-hydroxytryptamine receptor 2A,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL224.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL225,5-hydroxytryptamine receptor 2C,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL225.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL228,Sodium-dependent serotonin transporter,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL228.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL229,Alpha-1A adrenergic receptor,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL229.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL231,Histamine H1 receptor,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL231.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL232,Alpha-1B adrenergic receptor,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL232.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL233,Mu-type opioid receptor,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL233.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL2331043,Sodium channel alpha subunit,PROTEIN FAMILY,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL2331043.json,2026-11-22T02:51:56.395520+00:00;2026-11-22T02:53:02.141109+00:00
+CHEMBL2335,Lysosomal Pro-X carboxypeptidase,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL2335.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL234,D(3) dopamine receptor,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL234.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL236,Delta-type opioid receptor,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL236.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL2363064,Monoamine transporter,PROTEIN FAMILY,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL2363064.json,2026-11-22T02:52:02.958743+00:00;2026-11-22T02:53:02.141109+00:00
+CHEMBL237,Kappa-type opioid receptor,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL237.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL238,Sodium-dependent dopamine transporter,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL238.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL2384898,N-arachidonyl glycine receptor,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL2384898.json,2026-11-22T03:29:02.890536+00:00
+CHEMBL240,Voltage-gated inwardly rectifying potassium channel KCNH2,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL240.json,2026-11-22T03:29:02.894355+00:00
+CHEMBL250,Platelet-activating factor receptor,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL250.json,2026-11-22T03:29:02.894355+00:00
+CHEMBL253,Cannabinoid receptor 2,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL253.json,2026-11-22T03:29:02.894355+00:00
+CHEMBL287,Sigma non-opioid intracellular receptor 1,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL287.json,2026-11-22T03:29:02.894355+00:00
+CHEMBL3026,Gamma-aminobutyric acid receptor subunit alpha-3,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL3026.json,2026-11-22T03:29:02.894355+00:00
+CHEMBL3155,5-hydroxytryptamine receptor 7,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL3155.json,2026-11-22T03:29:02.894355+00:00
+CHEMBL3259470,G-protein coupled receptor 183,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL3259470.json,2026-11-22T03:29:02.894355+00:00
+CHEMBL3371,5-hydroxytryptamine receptor 6,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL3371.json,2026-11-22T03:29:02.894355+00:00
+CHEMBL3426,5-hydroxytryptamine receptor 5A,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL3426.json,2026-11-22T03:29:02.894355+00:00
+CHEMBL3691,Autotaxin,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL3691.json,2026-11-22T03:29:02.894355+00:00
+CHEMBL3883321,Mu opioid receptor/Alpha-2A adrenergic receptor,PROTEIN COMPLEX,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL3883321.json,2026-11-22T03:29:02.894355+00:00
+CHEMBL4523641,Gamma-aminobutyric acid receptor subunit alpha-5/beta-2/gamma-2,PROTEIN COMPLEX,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL4523641.json,2026-11-22T03:29:02.894355+00:00
+CHEMBL4956,Gamma-aminobutyric acid receptor subunit alpha-2,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL4956.json,2026-11-22T03:29:02.894355+00:00
+CHEMBL5112,Gamma-aminobutyric acid receptor subunit alpha-5,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL5112.json,2026-11-22T03:29:02.894355+00:00
+CHEMBL5857,Trace amine-associated receptor 1,SINGLE PROTEIN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL5857.json,2026-11-22T03:29:02.894355+00:00
+CHEMBL612442,Monoclonal antibody (mAb) 2E2,UNKNOWN,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL612442.json,2026-11-22T03:29:02.894355+00:00
+CHEMBL614818,HEK293,CELL-LINE,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL614818.json,2026-11-22T03:29:02.894355+00:00
+CHEMBL614910,SH-SY5Y,CELL-LINE,https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL614910.json,2026-11-22T03:29:02.894355+00:00

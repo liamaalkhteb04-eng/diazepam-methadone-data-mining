@@ -1,0 +1,10 @@
+﻿DB,Extracted information,Count and unit,Join key
+Classroom / PubChem,Inventory identities; PubChem compound IDs,373 classroom rows; 320 unique nonempty CIDs; 243 linked CID rows,CID; full InChIKey; explicit ChEMBL parent
+ChEMBL mechanism (A),Approved direct human mechanism target sets,59 drugs; 102 mechanism-target edges; 13 unique target IDs,parent ChEMBL molecule ID → target ChEMBL ID
+ChEMBL activity (B),pChEMBL≥6; human direct confidence7 complex /9 single,62 drugs; 641 activity IDs; 48 target IDs,molecule/parent → activity ID → assay ID → target ID
+UniProt / ChEMBL components,Human target components; component-to-gene cross-check,44 unique B component accessions; complexes remain target units,target ID → UniProt accession → official gene / Ensembl ID
+Reactome,Human pathway memberships; API/export mapping scope retained,157 accession-pathway records; 61 accessions; 62 pathways,UniProt accession → R-HSA pathway ID
+Open Targets,Direct disease/phenomenon associations; clinical-excluded sensitivity,3704 term-gene association rows; 5 terms,official gene / Ensembl ID → EFO/MONDO term ID; evidence ID → PMID
+ChEMBL metabolism / DailyMed,Substrate / inhibitor / inducer evidence; transporters separate,41 queried entities; 32 role-evidence rows; 2 shared center substrate enzymes,CID / parent → source metabolism or label ID → enzyme/transporter gene
+PubMed / primary studies,Actual coadministration endpoints and original Table3 summaries,6 Table3 cells; 8 repeated methadone patients (not24),drug pair → PMID16702892 → Table3 / cohort / condition / endpoint
+ClinPGx / CPIC + primary PGx,Drug-gene curated annotations and measured PK/response comparisons,7 selected CA rows; 2 pair records; 42 measured/observation comparison rows,drug identity + gene → CA/VA ID → original PMID; not independent DB replication

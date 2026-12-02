@@ -1,0 +1,254 @@
+﻿cid_a,cid_b,drug_a,drug_b,chembl_a,chembl_b,A_n_a,A_n_b,A_shared,A_union,A_jaccard,A_jaccard_exact,A_overlap,A_overlap_exact,A_shared_ids,A_shared_names,B_n_a,B_n_b,B_shared,B_union,B_jaccard,B_jaccard_exact,B_overlap,B_overlap_exact,B_shared_ids,B_shared_names,changed_exact,changed_original_float,value_origin
+2118,3016,ALPRAZOLAM,DIAZEPAM,CHEMBL661,CHEMBL12,1,1,1,1,1.0,1,1.0,1,CHEMBL2093872,GABA-A receptor; anion channel,5,13,4,14,0.2857142857142857,2/7,0.8,4/5,CHEMBL2095172;CHEMBL2111339;CHEMBL2111413;CHEMBL4523641,GABA-A receptor; alpha-1/beta-2/gamma-2; GABA A receptor alpha-3/beta-2/gamma-2; GABA A receptor alpha-2/beta-2/gamma-2; Gamma-aminobutyric acid receptor subunit alpha-5/beta-2/gamma-2,True,True,analysis-calculated from frozen target IDs
+2118,3345,ALPRAZOLAM,FENTANYL,CHEMBL661,CHEMBL596,1,1,0,2,0.0,0,0.0,0,,,5,5,0,10,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+2118,3380,ALPRAZOLAM,FLUNITRAZEPAM,CHEMBL661,CHEMBL13280,1,1,1,1,1.0,1,1.0,1,CHEMBL2093872,GABA-A receptor; anion channel,5,4,4,5,0.8,4/5,1.0,1,CHEMBL2095172;CHEMBL2111339;CHEMBL2111413;CHEMBL4523641,GABA-A receptor; alpha-1/beta-2/gamma-2; GABA A receptor alpha-3/beta-2/gamma-2; GABA A receptor alpha-2/beta-2/gamma-2; Gamma-aminobutyric acid receptor subunit alpha-5/beta-2/gamma-2,True,True,analysis-calculated from frozen target IDs
+2118,4020,ALPRAZOLAM,MAZINDOL,CHEMBL661,CHEMBL781,1,1,0,2,0.0,0,0.0,0,,,5,3,0,8,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+2118,4064,ALPRAZOLAM,MEPROBAMATE,CHEMBL661,CHEMBL979,1,1,1,1,1.0,1,1.0,1,CHEMBL2093872,GABA-A receptor; anion channel,5,1,1,5,0.2,1/5,1.0,1,CHEMBL1293235,Prelamin-A/C,True,True,analysis-calculated from frozen target IDs
+2118,4095,ALPRAZOLAM,METHADONE,CHEMBL661,CHEMBL651,1,1,0,2,0.0,0,0.0,0,,,5,1,0,6,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+2118,4158,ALPRAZOLAM,METHYLPHENIDATE,CHEMBL661,CHEMBL796,1,2,0,3,0.0,0,0.0,0,,,5,3,1,7,0.14285714285714285,1/7,0.3333333333333333,1/3,CHEMBL1293235,Prelamin-A/C,True,True,analysis-calculated from frozen target IDs
+2118,4616,ALPRAZOLAM,OXAZEPAM,CHEMBL661,CHEMBL568,1,1,1,1,1.0,1,1.0,1,CHEMBL2093872,GABA-A receptor; anion channel,5,1,1,5,0.2,1/5,1.0,1,CHEMBL1293235,Prelamin-A/C,True,True,analysis-calculated from frozen target IDs
+2118,5391,ALPRAZOLAM,TEMAZEPAM,CHEMBL661,CHEMBL967,1,1,1,1,1.0,1,1.0,1,CHEMBL2093872,GABA-A receptor; anion channel,5,1,1,5,0.2,1/5,1.0,1,CHEMBL1293235,Prelamin-A/C,True,True,analysis-calculated from frozen target IDs
+2118,5732,ALPRAZOLAM,ZOLPIDEM,CHEMBL661,CHEMBL911,1,1,0,2,0.0,0,0.0,0,,,5,8,2,11,0.18181818181818182,2/11,0.4,2/5,CHEMBL2095172;CHEMBL2111413,GABA-A receptor; alpha-1/beta-2/gamma-2; GABA A receptor alpha-2/beta-2/gamma-2,True,True,analysis-calculated from frozen target IDs
+2118,5826,ALPRAZOLAM,DEXAMFETAMINE,CHEMBL661,CHEMBL612,1,3,0,4,0.0,0,0.0,0,,,5,3,0,8,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+2118,6292,ALPRAZOLAM,METHAQUALONE,CHEMBL661,CHEMBL282052,1,1,1,1,1.0,1,1.0,1,CHEMBL2093872,GABA-A receptor; anion channel,5,1,1,5,0.2,1/5,1.0,1,CHEMBL1293235,Prelamin-A/C,True,True,analysis-calculated from frozen target IDs
+2118,13505,ALPRAZOLAM,DIPHENOXYLATE,CHEMBL661,CHEMBL1201294,1,1,0,2,0.0,0,0.0,0,,,5,1,0,6,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+2118,16078,ALPRAZOLAM,"CANNABIS RESIN, EXTRACTS and TINCTURES",CHEMBL661,CHEMBL465,1,1,0,2,0.0,0,0.0,0,,,5,7,0,12,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+2118,41693,ALPRAZOLAM,SUFENTANIL,CHEMBL661,CHEMBL658,1,1,0,2,0.0,0,0.0,0,,,5,1,0,6,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+2118,446220,ALPRAZOLAM,COCAINE,CHEMBL661,CHEMBL370805,1,1,0,2,0.0,0,0.0,0,,,5,4,0,9,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+2118,5284569,ALPRAZOLAM,HYDROCODONE,CHEMBL661,CHEMBL1457,1,1,0,2,0.0,0,0.0,0,,,5,2,0,7,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+2118,5284570,ALPRAZOLAM,HYDROMORPHONE,CHEMBL661,CHEMBL398707,1,1,0,2,0.0,0,0.0,0,,,5,3,0,8,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+2118,5284603,ALPRAZOLAM,OXYCODONE,CHEMBL661,CHEMBL656,1,1,0,2,0.0,0,0.0,0,,,5,1,0,6,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+2118,5284604,ALPRAZOLAM,OXYMORPHONE,CHEMBL661,CHEMBL963,1,1,0,2,0.0,0,0.0,0,,,5,3,0,8,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+2118,5288826,ALPRAZOLAM,MORPHINE,CHEMBL661,CHEMBL70,1,1,0,2,0.0,0,0.0,0,,,5,4,0,9,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+2118,5359272,ALPRAZOLAM,LEVORPHANOL2,CHEMBL661,CHEMBL592,1,1,0,2,0.0,0,0.0,0,,,5,3,0,8,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3016,3345,DIAZEPAM,FENTANYL,CHEMBL12,CHEMBL596,1,1,0,2,0.0,0,0.0,0,,,13,5,0,18,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3016,3380,DIAZEPAM,FLUNITRAZEPAM,CHEMBL12,CHEMBL13280,1,1,1,1,1.0,1,1.0,1,CHEMBL2093872,GABA-A receptor; anion channel,13,4,4,13,0.3076923076923077,4/13,1.0,1,CHEMBL2095172;CHEMBL2111339;CHEMBL2111413;CHEMBL4523641,GABA-A receptor; alpha-1/beta-2/gamma-2; GABA A receptor alpha-3/beta-2/gamma-2; GABA A receptor alpha-2/beta-2/gamma-2; Gamma-aminobutyric acid receptor subunit alpha-5/beta-2/gamma-2,True,True,analysis-calculated from frozen target IDs
+3016,4020,DIAZEPAM,MAZINDOL,CHEMBL12,CHEMBL781,1,1,0,2,0.0,0,0.0,0,,,13,3,0,16,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3016,4064,DIAZEPAM,MEPROBAMATE,CHEMBL12,CHEMBL979,1,1,1,1,1.0,1,1.0,1,CHEMBL2093872,GABA-A receptor; anion channel,13,1,0,14,0.0,0,0.0,0,,,True,True,analysis-calculated from frozen target IDs
+3016,4095,DIAZEPAM,METHADONE,CHEMBL12,CHEMBL651,1,1,0,2,0.0,0,0.0,0,,,13,1,0,14,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3016,4158,DIAZEPAM,METHYLPHENIDATE,CHEMBL12,CHEMBL796,1,2,0,3,0.0,0,0.0,0,,,13,3,0,16,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3016,4616,DIAZEPAM,OXAZEPAM,CHEMBL12,CHEMBL568,1,1,1,1,1.0,1,1.0,1,CHEMBL2093872,GABA-A receptor; anion channel,13,1,0,14,0.0,0,0.0,0,,,True,True,analysis-calculated from frozen target IDs
+3016,5391,DIAZEPAM,TEMAZEPAM,CHEMBL12,CHEMBL967,1,1,1,1,1.0,1,1.0,1,CHEMBL2093872,GABA-A receptor; anion channel,13,1,0,14,0.0,0,0.0,0,,,True,True,analysis-calculated from frozen target IDs
+3016,5732,DIAZEPAM,ZOLPIDEM,CHEMBL12,CHEMBL911,1,1,0,2,0.0,0,0.0,0,,,13,8,8,13,0.6153846153846154,8/13,1.0,1,CHEMBL1962;CHEMBL2094120;CHEMBL2094121;CHEMBL2094130;CHEMBL2095172;CHEMBL2111392;CHEMBL2111413;CHEMBL3026,Gamma-aminobutyric acid receptor subunit alpha-1; GABA-A receptor; alpha-3/beta-3/gamma-2; GABA-A receptor; alpha-1/beta-3/gamma-2; GABA-A receptor; alpha-2/beta-3/gamma-2; GABA-A receptor; alpha-1/beta-2/gamma-2; GABA A receptor alpha-1/beta-1/gamma-2; GABA A receptor alpha-2/beta-2/gamma-2; Gamma-aminobutyric acid receptor subunit alpha-3,True,True,analysis-calculated from frozen target IDs
+3016,5826,DIAZEPAM,DEXAMFETAMINE,CHEMBL12,CHEMBL612,1,3,0,4,0.0,0,0.0,0,,,13,3,0,16,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3016,6292,DIAZEPAM,METHAQUALONE,CHEMBL12,CHEMBL282052,1,1,1,1,1.0,1,1.0,1,CHEMBL2093872,GABA-A receptor; anion channel,13,1,0,14,0.0,0,0.0,0,,,True,True,analysis-calculated from frozen target IDs
+3016,13505,DIAZEPAM,DIPHENOXYLATE,CHEMBL12,CHEMBL1201294,1,1,0,2,0.0,0,0.0,0,,,13,1,0,14,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3016,16078,DIAZEPAM,"CANNABIS RESIN, EXTRACTS and TINCTURES",CHEMBL12,CHEMBL465,1,1,0,2,0.0,0,0.0,0,,,13,7,0,20,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3016,41693,DIAZEPAM,SUFENTANIL,CHEMBL12,CHEMBL658,1,1,0,2,0.0,0,0.0,0,,,13,1,0,14,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3016,446220,DIAZEPAM,COCAINE,CHEMBL12,CHEMBL370805,1,1,0,2,0.0,0,0.0,0,,,13,4,0,17,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3016,5284569,DIAZEPAM,HYDROCODONE,CHEMBL12,CHEMBL1457,1,1,0,2,0.0,0,0.0,0,,,13,2,0,15,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3016,5284570,DIAZEPAM,HYDROMORPHONE,CHEMBL12,CHEMBL398707,1,1,0,2,0.0,0,0.0,0,,,13,3,0,16,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3016,5284603,DIAZEPAM,OXYCODONE,CHEMBL12,CHEMBL656,1,1,0,2,0.0,0,0.0,0,,,13,1,0,14,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3016,5284604,DIAZEPAM,OXYMORPHONE,CHEMBL12,CHEMBL963,1,1,0,2,0.0,0,0.0,0,,,13,3,0,16,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3016,5288826,DIAZEPAM,MORPHINE,CHEMBL12,CHEMBL70,1,1,0,2,0.0,0,0.0,0,,,13,4,0,17,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3016,5359272,DIAZEPAM,LEVORPHANOL2,CHEMBL12,CHEMBL592,1,1,0,2,0.0,0,0.0,0,,,13,3,0,16,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3345,3380,FENTANYL,FLUNITRAZEPAM,CHEMBL596,CHEMBL13280,1,1,0,2,0.0,0,0.0,0,,,5,4,0,9,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3345,4020,FENTANYL,MAZINDOL,CHEMBL596,CHEMBL781,1,1,0,2,0.0,0,0.0,0,,,5,3,0,8,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3345,4064,FENTANYL,MEPROBAMATE,CHEMBL596,CHEMBL979,1,1,0,2,0.0,0,0.0,0,,,5,1,0,6,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3345,4095,FENTANYL,METHADONE,CHEMBL596,CHEMBL651,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,5,1,1,5,0.2,1/5,1.0,1,CHEMBL233,Mu-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+3345,4158,FENTANYL,METHYLPHENIDATE,CHEMBL596,CHEMBL796,1,2,0,3,0.0,0,0.0,0,,,5,3,0,8,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3345,4616,FENTANYL,OXAZEPAM,CHEMBL596,CHEMBL568,1,1,0,2,0.0,0,0.0,0,,,5,1,0,6,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3345,5391,FENTANYL,TEMAZEPAM,CHEMBL596,CHEMBL967,1,1,0,2,0.0,0,0.0,0,,,5,1,0,6,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3345,5732,FENTANYL,ZOLPIDEM,CHEMBL596,CHEMBL911,1,1,0,2,0.0,0,0.0,0,,,5,8,0,13,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3345,5826,FENTANYL,DEXAMFETAMINE,CHEMBL596,CHEMBL612,1,3,0,4,0.0,0,0.0,0,,,5,3,0,8,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3345,6292,FENTANYL,METHAQUALONE,CHEMBL596,CHEMBL282052,1,1,0,2,0.0,0,0.0,0,,,5,1,0,6,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3345,13505,FENTANYL,DIPHENOXYLATE,CHEMBL596,CHEMBL1201294,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,5,1,1,5,0.2,1/5,1.0,1,CHEMBL233,Mu-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+3345,16078,FENTANYL,"CANNABIS RESIN, EXTRACTS and TINCTURES",CHEMBL596,CHEMBL465,1,1,0,2,0.0,0,0.0,0,,,5,7,0,12,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3345,41693,FENTANYL,SUFENTANIL,CHEMBL596,CHEMBL658,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,5,1,1,5,0.2,1/5,1.0,1,CHEMBL233,Mu-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+3345,446220,FENTANYL,COCAINE,CHEMBL596,CHEMBL370805,1,1,0,2,0.0,0,0.0,0,,,5,4,0,9,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3345,5284569,FENTANYL,HYDROCODONE,CHEMBL596,CHEMBL1457,1,1,0,2,0.0,0,0.0,0,,,5,2,2,5,0.4,2/5,1.0,1,CHEMBL233;CHEMBL237,Mu-type opioid receptor; Kappa-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+3345,5284570,FENTANYL,HYDROMORPHONE,CHEMBL596,CHEMBL398707,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,5,3,3,5,0.6,3/5,1.0,1,CHEMBL233;CHEMBL236;CHEMBL237,Mu-type opioid receptor; Delta-type opioid receptor; Kappa-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+3345,5284603,FENTANYL,OXYCODONE,CHEMBL596,CHEMBL656,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,5,1,1,5,0.2,1/5,1.0,1,CHEMBL233,Mu-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+3345,5284604,FENTANYL,OXYMORPHONE,CHEMBL596,CHEMBL963,1,1,0,2,0.0,0,0.0,0,,,5,3,3,5,0.6,3/5,1.0,1,CHEMBL233;CHEMBL236;CHEMBL237,Mu-type opioid receptor; Delta-type opioid receptor; Kappa-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+3345,5288826,FENTANYL,MORPHINE,CHEMBL596,CHEMBL70,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,5,4,3,6,0.5,1/2,0.75,3/4,CHEMBL233;CHEMBL236;CHEMBL237,Mu-type opioid receptor; Delta-type opioid receptor; Kappa-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+3345,5359272,FENTANYL,LEVORPHANOL2,CHEMBL596,CHEMBL592,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,5,3,3,5,0.6,3/5,1.0,1,CHEMBL233;CHEMBL236;CHEMBL237,Mu-type opioid receptor; Delta-type opioid receptor; Kappa-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+3380,4020,FLUNITRAZEPAM,MAZINDOL,CHEMBL13280,CHEMBL781,1,1,0,2,0.0,0,0.0,0,,,4,3,0,7,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3380,4064,FLUNITRAZEPAM,MEPROBAMATE,CHEMBL13280,CHEMBL979,1,1,1,1,1.0,1,1.0,1,CHEMBL2093872,GABA-A receptor; anion channel,4,1,0,5,0.0,0,0.0,0,,,True,True,analysis-calculated from frozen target IDs
+3380,4095,FLUNITRAZEPAM,METHADONE,CHEMBL13280,CHEMBL651,1,1,0,2,0.0,0,0.0,0,,,4,1,0,5,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3380,4158,FLUNITRAZEPAM,METHYLPHENIDATE,CHEMBL13280,CHEMBL796,1,2,0,3,0.0,0,0.0,0,,,4,3,0,7,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3380,4616,FLUNITRAZEPAM,OXAZEPAM,CHEMBL13280,CHEMBL568,1,1,1,1,1.0,1,1.0,1,CHEMBL2093872,GABA-A receptor; anion channel,4,1,0,5,0.0,0,0.0,0,,,True,True,analysis-calculated from frozen target IDs
+3380,5391,FLUNITRAZEPAM,TEMAZEPAM,CHEMBL13280,CHEMBL967,1,1,1,1,1.0,1,1.0,1,CHEMBL2093872,GABA-A receptor; anion channel,4,1,0,5,0.0,0,0.0,0,,,True,True,analysis-calculated from frozen target IDs
+3380,5732,FLUNITRAZEPAM,ZOLPIDEM,CHEMBL13280,CHEMBL911,1,1,0,2,0.0,0,0.0,0,,,4,8,2,10,0.2,1/5,0.5,1/2,CHEMBL2095172;CHEMBL2111413,GABA-A receptor; alpha-1/beta-2/gamma-2; GABA A receptor alpha-2/beta-2/gamma-2,True,True,analysis-calculated from frozen target IDs
+3380,5826,FLUNITRAZEPAM,DEXAMFETAMINE,CHEMBL13280,CHEMBL612,1,3,0,4,0.0,0,0.0,0,,,4,3,0,7,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3380,6292,FLUNITRAZEPAM,METHAQUALONE,CHEMBL13280,CHEMBL282052,1,1,1,1,1.0,1,1.0,1,CHEMBL2093872,GABA-A receptor; anion channel,4,1,0,5,0.0,0,0.0,0,,,True,True,analysis-calculated from frozen target IDs
+3380,13505,FLUNITRAZEPAM,DIPHENOXYLATE,CHEMBL13280,CHEMBL1201294,1,1,0,2,0.0,0,0.0,0,,,4,1,0,5,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3380,16078,FLUNITRAZEPAM,"CANNABIS RESIN, EXTRACTS and TINCTURES",CHEMBL13280,CHEMBL465,1,1,0,2,0.0,0,0.0,0,,,4,7,0,11,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3380,41693,FLUNITRAZEPAM,SUFENTANIL,CHEMBL13280,CHEMBL658,1,1,0,2,0.0,0,0.0,0,,,4,1,0,5,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3380,446220,FLUNITRAZEPAM,COCAINE,CHEMBL13280,CHEMBL370805,1,1,0,2,0.0,0,0.0,0,,,4,4,0,8,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3380,5284569,FLUNITRAZEPAM,HYDROCODONE,CHEMBL13280,CHEMBL1457,1,1,0,2,0.0,0,0.0,0,,,4,2,0,6,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3380,5284570,FLUNITRAZEPAM,HYDROMORPHONE,CHEMBL13280,CHEMBL398707,1,1,0,2,0.0,0,0.0,0,,,4,3,0,7,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3380,5284603,FLUNITRAZEPAM,OXYCODONE,CHEMBL13280,CHEMBL656,1,1,0,2,0.0,0,0.0,0,,,4,1,0,5,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3380,5284604,FLUNITRAZEPAM,OXYMORPHONE,CHEMBL13280,CHEMBL963,1,1,0,2,0.0,0,0.0,0,,,4,3,0,7,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3380,5288826,FLUNITRAZEPAM,MORPHINE,CHEMBL13280,CHEMBL70,1,1,0,2,0.0,0,0.0,0,,,4,4,0,8,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+3380,5359272,FLUNITRAZEPAM,LEVORPHANOL2,CHEMBL13280,CHEMBL592,1,1,0,2,0.0,0,0.0,0,,,4,3,0,7,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4020,4064,MAZINDOL,MEPROBAMATE,CHEMBL781,CHEMBL979,1,1,0,2,0.0,0,0.0,0,,,3,1,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4020,4095,MAZINDOL,METHADONE,CHEMBL781,CHEMBL651,1,1,0,2,0.0,0,0.0,0,,,3,1,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4020,4158,MAZINDOL,METHYLPHENIDATE,CHEMBL781,CHEMBL796,1,2,0,3,0.0,0,0.0,0,,,3,3,2,4,0.5,1/2,0.6666666666666666,2/3,CHEMBL222;CHEMBL238,Sodium-dependent noradrenaline transporter; Sodium-dependent dopamine transporter,True,True,analysis-calculated from frozen target IDs
+4020,4616,MAZINDOL,OXAZEPAM,CHEMBL781,CHEMBL568,1,1,0,2,0.0,0,0.0,0,,,3,1,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4020,5391,MAZINDOL,TEMAZEPAM,CHEMBL781,CHEMBL967,1,1,0,2,0.0,0,0.0,0,,,3,1,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4020,5732,MAZINDOL,ZOLPIDEM,CHEMBL781,CHEMBL911,1,1,0,2,0.0,0,0.0,0,,,3,8,0,11,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4020,5826,MAZINDOL,DEXAMFETAMINE,CHEMBL781,CHEMBL612,1,3,0,4,0.0,0,0.0,0,,,3,3,2,4,0.5,1/2,0.6666666666666666,2/3,CHEMBL222;CHEMBL238,Sodium-dependent noradrenaline transporter; Sodium-dependent dopamine transporter,True,True,analysis-calculated from frozen target IDs
+4020,6292,MAZINDOL,METHAQUALONE,CHEMBL781,CHEMBL282052,1,1,0,2,0.0,0,0.0,0,,,3,1,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4020,13505,MAZINDOL,DIPHENOXYLATE,CHEMBL781,CHEMBL1201294,1,1,0,2,0.0,0,0.0,0,,,3,1,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4020,16078,MAZINDOL,"CANNABIS RESIN, EXTRACTS and TINCTURES",CHEMBL781,CHEMBL465,1,1,0,2,0.0,0,0.0,0,,,3,7,0,10,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4020,41693,MAZINDOL,SUFENTANIL,CHEMBL781,CHEMBL658,1,1,0,2,0.0,0,0.0,0,,,3,1,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4020,446220,MAZINDOL,COCAINE,CHEMBL781,CHEMBL370805,1,1,0,2,0.0,0,0.0,0,,,3,4,3,4,0.75,3/4,1.0,1,CHEMBL222;CHEMBL228;CHEMBL238,Sodium-dependent noradrenaline transporter; Sodium-dependent serotonin transporter; Sodium-dependent dopamine transporter,True,True,analysis-calculated from frozen target IDs
+4020,5284569,MAZINDOL,HYDROCODONE,CHEMBL781,CHEMBL1457,1,1,0,2,0.0,0,0.0,0,,,3,2,0,5,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4020,5284570,MAZINDOL,HYDROMORPHONE,CHEMBL781,CHEMBL398707,1,1,0,2,0.0,0,0.0,0,,,3,3,0,6,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4020,5284603,MAZINDOL,OXYCODONE,CHEMBL781,CHEMBL656,1,1,0,2,0.0,0,0.0,0,,,3,1,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4020,5284604,MAZINDOL,OXYMORPHONE,CHEMBL781,CHEMBL963,1,1,0,2,0.0,0,0.0,0,,,3,3,0,6,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4020,5288826,MAZINDOL,MORPHINE,CHEMBL781,CHEMBL70,1,1,0,2,0.0,0,0.0,0,,,3,4,0,7,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4020,5359272,MAZINDOL,LEVORPHANOL2,CHEMBL781,CHEMBL592,1,1,0,2,0.0,0,0.0,0,,,3,3,0,6,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4064,4095,MEPROBAMATE,METHADONE,CHEMBL979,CHEMBL651,1,1,0,2,0.0,0,0.0,0,,,1,1,0,2,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4064,4158,MEPROBAMATE,METHYLPHENIDATE,CHEMBL979,CHEMBL796,1,2,0,3,0.0,0,0.0,0,,,1,3,1,3,0.3333333333333333,1/3,1.0,1,CHEMBL1293235,Prelamin-A/C,True,True,analysis-calculated from frozen target IDs
+4064,4616,MEPROBAMATE,OXAZEPAM,CHEMBL979,CHEMBL568,1,1,1,1,1.0,1,1.0,1,CHEMBL2093872,GABA-A receptor; anion channel,1,1,1,1,1.0,1,1.0,1,CHEMBL1293235,Prelamin-A/C,False,False,analysis-calculated from frozen target IDs
+4064,5391,MEPROBAMATE,TEMAZEPAM,CHEMBL979,CHEMBL967,1,1,1,1,1.0,1,1.0,1,CHEMBL2093872,GABA-A receptor; anion channel,1,1,1,1,1.0,1,1.0,1,CHEMBL1293235,Prelamin-A/C,False,False,analysis-calculated from frozen target IDs
+4064,5732,MEPROBAMATE,ZOLPIDEM,CHEMBL979,CHEMBL911,1,1,0,2,0.0,0,0.0,0,,,1,8,0,9,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4064,5826,MEPROBAMATE,DEXAMFETAMINE,CHEMBL979,CHEMBL612,1,3,0,4,0.0,0,0.0,0,,,1,3,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4064,6292,MEPROBAMATE,METHAQUALONE,CHEMBL979,CHEMBL282052,1,1,1,1,1.0,1,1.0,1,CHEMBL2093872,GABA-A receptor; anion channel,1,1,1,1,1.0,1,1.0,1,CHEMBL1293235,Prelamin-A/C,False,False,analysis-calculated from frozen target IDs
+4064,13505,MEPROBAMATE,DIPHENOXYLATE,CHEMBL979,CHEMBL1201294,1,1,0,2,0.0,0,0.0,0,,,1,1,0,2,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4064,16078,MEPROBAMATE,"CANNABIS RESIN, EXTRACTS and TINCTURES",CHEMBL979,CHEMBL465,1,1,0,2,0.0,0,0.0,0,,,1,7,0,8,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4064,41693,MEPROBAMATE,SUFENTANIL,CHEMBL979,CHEMBL658,1,1,0,2,0.0,0,0.0,0,,,1,1,0,2,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4064,446220,MEPROBAMATE,COCAINE,CHEMBL979,CHEMBL370805,1,1,0,2,0.0,0,0.0,0,,,1,4,0,5,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4064,5284569,MEPROBAMATE,HYDROCODONE,CHEMBL979,CHEMBL1457,1,1,0,2,0.0,0,0.0,0,,,1,2,0,3,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4064,5284570,MEPROBAMATE,HYDROMORPHONE,CHEMBL979,CHEMBL398707,1,1,0,2,0.0,0,0.0,0,,,1,3,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4064,5284603,MEPROBAMATE,OXYCODONE,CHEMBL979,CHEMBL656,1,1,0,2,0.0,0,0.0,0,,,1,1,0,2,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4064,5284604,MEPROBAMATE,OXYMORPHONE,CHEMBL979,CHEMBL963,1,1,0,2,0.0,0,0.0,0,,,1,3,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4064,5288826,MEPROBAMATE,MORPHINE,CHEMBL979,CHEMBL70,1,1,0,2,0.0,0,0.0,0,,,1,4,0,5,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4064,5359272,MEPROBAMATE,LEVORPHANOL2,CHEMBL979,CHEMBL592,1,1,0,2,0.0,0,0.0,0,,,1,3,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4095,4158,METHADONE,METHYLPHENIDATE,CHEMBL651,CHEMBL796,1,2,0,3,0.0,0,0.0,0,,,1,3,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4095,4616,METHADONE,OXAZEPAM,CHEMBL651,CHEMBL568,1,1,0,2,0.0,0,0.0,0,,,1,1,0,2,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4095,5391,METHADONE,TEMAZEPAM,CHEMBL651,CHEMBL967,1,1,0,2,0.0,0,0.0,0,,,1,1,0,2,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4095,5732,METHADONE,ZOLPIDEM,CHEMBL651,CHEMBL911,1,1,0,2,0.0,0,0.0,0,,,1,8,0,9,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4095,5826,METHADONE,DEXAMFETAMINE,CHEMBL651,CHEMBL612,1,3,0,4,0.0,0,0.0,0,,,1,3,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4095,6292,METHADONE,METHAQUALONE,CHEMBL651,CHEMBL282052,1,1,0,2,0.0,0,0.0,0,,,1,1,0,2,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4095,13505,METHADONE,DIPHENOXYLATE,CHEMBL651,CHEMBL1201294,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,False,False,analysis-calculated from frozen target IDs
+4095,16078,METHADONE,"CANNABIS RESIN, EXTRACTS and TINCTURES",CHEMBL651,CHEMBL465,1,1,0,2,0.0,0,0.0,0,,,1,7,0,8,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4095,41693,METHADONE,SUFENTANIL,CHEMBL651,CHEMBL658,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,False,False,analysis-calculated from frozen target IDs
+4095,446220,METHADONE,COCAINE,CHEMBL651,CHEMBL370805,1,1,0,2,0.0,0,0.0,0,,,1,4,0,5,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4095,5284569,METHADONE,HYDROCODONE,CHEMBL651,CHEMBL1457,1,1,0,2,0.0,0,0.0,0,,,1,2,1,2,0.5,1/2,1.0,1,CHEMBL233,Mu-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+4095,5284570,METHADONE,HYDROMORPHONE,CHEMBL651,CHEMBL398707,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,1,3,1,3,0.3333333333333333,1/3,1.0,1,CHEMBL233,Mu-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+4095,5284603,METHADONE,OXYCODONE,CHEMBL651,CHEMBL656,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,False,False,analysis-calculated from frozen target IDs
+4095,5284604,METHADONE,OXYMORPHONE,CHEMBL651,CHEMBL963,1,1,0,2,0.0,0,0.0,0,,,1,3,1,3,0.3333333333333333,1/3,1.0,1,CHEMBL233,Mu-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+4095,5288826,METHADONE,MORPHINE,CHEMBL651,CHEMBL70,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,1,4,1,4,0.25,1/4,1.0,1,CHEMBL233,Mu-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+4095,5359272,METHADONE,LEVORPHANOL2,CHEMBL651,CHEMBL592,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,1,3,1,3,0.3333333333333333,1/3,1.0,1,CHEMBL233,Mu-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+4158,4616,METHYLPHENIDATE,OXAZEPAM,CHEMBL796,CHEMBL568,2,1,0,3,0.0,0,0.0,0,,,3,1,1,3,0.3333333333333333,1/3,1.0,1,CHEMBL1293235,Prelamin-A/C,True,True,analysis-calculated from frozen target IDs
+4158,5391,METHYLPHENIDATE,TEMAZEPAM,CHEMBL796,CHEMBL967,2,1,0,3,0.0,0,0.0,0,,,3,1,1,3,0.3333333333333333,1/3,1.0,1,CHEMBL1293235,Prelamin-A/C,True,True,analysis-calculated from frozen target IDs
+4158,5732,METHYLPHENIDATE,ZOLPIDEM,CHEMBL796,CHEMBL911,2,1,0,3,0.0,0,0.0,0,,,3,8,0,11,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4158,5826,METHYLPHENIDATE,DEXAMFETAMINE,CHEMBL796,CHEMBL612,2,3,2,3,0.6666666666666666,2/3,1.0,1,CHEMBL222;CHEMBL238,Sodium-dependent noradrenaline transporter; Sodium-dependent dopamine transporter,3,3,2,4,0.5,1/2,0.6666666666666666,2/3,CHEMBL222;CHEMBL238,Sodium-dependent noradrenaline transporter; Sodium-dependent dopamine transporter,True,True,analysis-calculated from frozen target IDs
+4158,6292,METHYLPHENIDATE,METHAQUALONE,CHEMBL796,CHEMBL282052,2,1,0,3,0.0,0,0.0,0,,,3,1,1,3,0.3333333333333333,1/3,1.0,1,CHEMBL1293235,Prelamin-A/C,True,True,analysis-calculated from frozen target IDs
+4158,13505,METHYLPHENIDATE,DIPHENOXYLATE,CHEMBL796,CHEMBL1201294,2,1,0,3,0.0,0,0.0,0,,,3,1,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4158,16078,METHYLPHENIDATE,"CANNABIS RESIN, EXTRACTS and TINCTURES",CHEMBL796,CHEMBL465,2,1,0,3,0.0,0,0.0,0,,,3,7,0,10,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4158,41693,METHYLPHENIDATE,SUFENTANIL,CHEMBL796,CHEMBL658,2,1,0,3,0.0,0,0.0,0,,,3,1,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4158,446220,METHYLPHENIDATE,COCAINE,CHEMBL796,CHEMBL370805,2,1,0,3,0.0,0,0.0,0,,,3,4,2,5,0.4,2/5,0.6666666666666666,2/3,CHEMBL222;CHEMBL238,Sodium-dependent noradrenaline transporter; Sodium-dependent dopamine transporter,True,True,analysis-calculated from frozen target IDs
+4158,5284569,METHYLPHENIDATE,HYDROCODONE,CHEMBL796,CHEMBL1457,2,1,0,3,0.0,0,0.0,0,,,3,2,0,5,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4158,5284570,METHYLPHENIDATE,HYDROMORPHONE,CHEMBL796,CHEMBL398707,2,1,0,3,0.0,0,0.0,0,,,3,3,0,6,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4158,5284603,METHYLPHENIDATE,OXYCODONE,CHEMBL796,CHEMBL656,2,1,0,3,0.0,0,0.0,0,,,3,1,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4158,5284604,METHYLPHENIDATE,OXYMORPHONE,CHEMBL796,CHEMBL963,2,1,0,3,0.0,0,0.0,0,,,3,3,0,6,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4158,5288826,METHYLPHENIDATE,MORPHINE,CHEMBL796,CHEMBL70,2,1,0,3,0.0,0,0.0,0,,,3,4,0,7,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4158,5359272,METHYLPHENIDATE,LEVORPHANOL2,CHEMBL796,CHEMBL592,2,1,0,3,0.0,0,0.0,0,,,3,3,0,6,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4616,5391,OXAZEPAM,TEMAZEPAM,CHEMBL568,CHEMBL967,1,1,1,1,1.0,1,1.0,1,CHEMBL2093872,GABA-A receptor; anion channel,1,1,1,1,1.0,1,1.0,1,CHEMBL1293235,Prelamin-A/C,False,False,analysis-calculated from frozen target IDs
+4616,5732,OXAZEPAM,ZOLPIDEM,CHEMBL568,CHEMBL911,1,1,0,2,0.0,0,0.0,0,,,1,8,0,9,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4616,5826,OXAZEPAM,DEXAMFETAMINE,CHEMBL568,CHEMBL612,1,3,0,4,0.0,0,0.0,0,,,1,3,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4616,6292,OXAZEPAM,METHAQUALONE,CHEMBL568,CHEMBL282052,1,1,1,1,1.0,1,1.0,1,CHEMBL2093872,GABA-A receptor; anion channel,1,1,1,1,1.0,1,1.0,1,CHEMBL1293235,Prelamin-A/C,False,False,analysis-calculated from frozen target IDs
+4616,13505,OXAZEPAM,DIPHENOXYLATE,CHEMBL568,CHEMBL1201294,1,1,0,2,0.0,0,0.0,0,,,1,1,0,2,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4616,16078,OXAZEPAM,"CANNABIS RESIN, EXTRACTS and TINCTURES",CHEMBL568,CHEMBL465,1,1,0,2,0.0,0,0.0,0,,,1,7,0,8,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4616,41693,OXAZEPAM,SUFENTANIL,CHEMBL568,CHEMBL658,1,1,0,2,0.0,0,0.0,0,,,1,1,0,2,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4616,446220,OXAZEPAM,COCAINE,CHEMBL568,CHEMBL370805,1,1,0,2,0.0,0,0.0,0,,,1,4,0,5,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4616,5284569,OXAZEPAM,HYDROCODONE,CHEMBL568,CHEMBL1457,1,1,0,2,0.0,0,0.0,0,,,1,2,0,3,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4616,5284570,OXAZEPAM,HYDROMORPHONE,CHEMBL568,CHEMBL398707,1,1,0,2,0.0,0,0.0,0,,,1,3,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4616,5284603,OXAZEPAM,OXYCODONE,CHEMBL568,CHEMBL656,1,1,0,2,0.0,0,0.0,0,,,1,1,0,2,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4616,5284604,OXAZEPAM,OXYMORPHONE,CHEMBL568,CHEMBL963,1,1,0,2,0.0,0,0.0,0,,,1,3,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4616,5288826,OXAZEPAM,MORPHINE,CHEMBL568,CHEMBL70,1,1,0,2,0.0,0,0.0,0,,,1,4,0,5,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+4616,5359272,OXAZEPAM,LEVORPHANOL2,CHEMBL568,CHEMBL592,1,1,0,2,0.0,0,0.0,0,,,1,3,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5391,5732,TEMAZEPAM,ZOLPIDEM,CHEMBL967,CHEMBL911,1,1,0,2,0.0,0,0.0,0,,,1,8,0,9,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5391,5826,TEMAZEPAM,DEXAMFETAMINE,CHEMBL967,CHEMBL612,1,3,0,4,0.0,0,0.0,0,,,1,3,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5391,6292,TEMAZEPAM,METHAQUALONE,CHEMBL967,CHEMBL282052,1,1,1,1,1.0,1,1.0,1,CHEMBL2093872,GABA-A receptor; anion channel,1,1,1,1,1.0,1,1.0,1,CHEMBL1293235,Prelamin-A/C,False,False,analysis-calculated from frozen target IDs
+5391,13505,TEMAZEPAM,DIPHENOXYLATE,CHEMBL967,CHEMBL1201294,1,1,0,2,0.0,0,0.0,0,,,1,1,0,2,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5391,16078,TEMAZEPAM,"CANNABIS RESIN, EXTRACTS and TINCTURES",CHEMBL967,CHEMBL465,1,1,0,2,0.0,0,0.0,0,,,1,7,0,8,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5391,41693,TEMAZEPAM,SUFENTANIL,CHEMBL967,CHEMBL658,1,1,0,2,0.0,0,0.0,0,,,1,1,0,2,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5391,446220,TEMAZEPAM,COCAINE,CHEMBL967,CHEMBL370805,1,1,0,2,0.0,0,0.0,0,,,1,4,0,5,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5391,5284569,TEMAZEPAM,HYDROCODONE,CHEMBL967,CHEMBL1457,1,1,0,2,0.0,0,0.0,0,,,1,2,0,3,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5391,5284570,TEMAZEPAM,HYDROMORPHONE,CHEMBL967,CHEMBL398707,1,1,0,2,0.0,0,0.0,0,,,1,3,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5391,5284603,TEMAZEPAM,OXYCODONE,CHEMBL967,CHEMBL656,1,1,0,2,0.0,0,0.0,0,,,1,1,0,2,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5391,5284604,TEMAZEPAM,OXYMORPHONE,CHEMBL967,CHEMBL963,1,1,0,2,0.0,0,0.0,0,,,1,3,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5391,5288826,TEMAZEPAM,MORPHINE,CHEMBL967,CHEMBL70,1,1,0,2,0.0,0,0.0,0,,,1,4,0,5,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5391,5359272,TEMAZEPAM,LEVORPHANOL2,CHEMBL967,CHEMBL592,1,1,0,2,0.0,0,0.0,0,,,1,3,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5732,5826,ZOLPIDEM,DEXAMFETAMINE,CHEMBL911,CHEMBL612,1,3,0,4,0.0,0,0.0,0,,,8,3,0,11,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5732,6292,ZOLPIDEM,METHAQUALONE,CHEMBL911,CHEMBL282052,1,1,0,2,0.0,0,0.0,0,,,8,1,0,9,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5732,13505,ZOLPIDEM,DIPHENOXYLATE,CHEMBL911,CHEMBL1201294,1,1,0,2,0.0,0,0.0,0,,,8,1,0,9,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5732,16078,ZOLPIDEM,"CANNABIS RESIN, EXTRACTS and TINCTURES",CHEMBL911,CHEMBL465,1,1,0,2,0.0,0,0.0,0,,,8,7,0,15,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5732,41693,ZOLPIDEM,SUFENTANIL,CHEMBL911,CHEMBL658,1,1,0,2,0.0,0,0.0,0,,,8,1,0,9,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5732,446220,ZOLPIDEM,COCAINE,CHEMBL911,CHEMBL370805,1,1,0,2,0.0,0,0.0,0,,,8,4,0,12,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5732,5284569,ZOLPIDEM,HYDROCODONE,CHEMBL911,CHEMBL1457,1,1,0,2,0.0,0,0.0,0,,,8,2,0,10,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5732,5284570,ZOLPIDEM,HYDROMORPHONE,CHEMBL911,CHEMBL398707,1,1,0,2,0.0,0,0.0,0,,,8,3,0,11,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5732,5284603,ZOLPIDEM,OXYCODONE,CHEMBL911,CHEMBL656,1,1,0,2,0.0,0,0.0,0,,,8,1,0,9,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5732,5284604,ZOLPIDEM,OXYMORPHONE,CHEMBL911,CHEMBL963,1,1,0,2,0.0,0,0.0,0,,,8,3,0,11,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5732,5288826,ZOLPIDEM,MORPHINE,CHEMBL911,CHEMBL70,1,1,0,2,0.0,0,0.0,0,,,8,4,0,12,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5732,5359272,ZOLPIDEM,LEVORPHANOL2,CHEMBL911,CHEMBL592,1,1,0,2,0.0,0,0.0,0,,,8,3,0,11,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5826,6292,DEXAMFETAMINE,METHAQUALONE,CHEMBL612,CHEMBL282052,3,1,0,4,0.0,0,0.0,0,,,3,1,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5826,13505,DEXAMFETAMINE,DIPHENOXYLATE,CHEMBL612,CHEMBL1201294,3,1,0,4,0.0,0,0.0,0,,,3,1,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5826,16078,DEXAMFETAMINE,"CANNABIS RESIN, EXTRACTS and TINCTURES",CHEMBL612,CHEMBL465,3,1,0,4,0.0,0,0.0,0,,,3,7,0,10,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5826,41693,DEXAMFETAMINE,SUFENTANIL,CHEMBL612,CHEMBL658,3,1,0,4,0.0,0,0.0,0,,,3,1,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5826,446220,DEXAMFETAMINE,COCAINE,CHEMBL612,CHEMBL370805,3,1,0,4,0.0,0,0.0,0,,,3,4,2,5,0.4,2/5,0.6666666666666666,2/3,CHEMBL222;CHEMBL238,Sodium-dependent noradrenaline transporter; Sodium-dependent dopamine transporter,True,True,analysis-calculated from frozen target IDs
+5826,5284569,DEXAMFETAMINE,HYDROCODONE,CHEMBL612,CHEMBL1457,3,1,0,4,0.0,0,0.0,0,,,3,2,0,5,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5826,5284570,DEXAMFETAMINE,HYDROMORPHONE,CHEMBL612,CHEMBL398707,3,1,0,4,0.0,0,0.0,0,,,3,3,0,6,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5826,5284603,DEXAMFETAMINE,OXYCODONE,CHEMBL612,CHEMBL656,3,1,0,4,0.0,0,0.0,0,,,3,1,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5826,5284604,DEXAMFETAMINE,OXYMORPHONE,CHEMBL612,CHEMBL963,3,1,0,4,0.0,0,0.0,0,,,3,3,0,6,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5826,5288826,DEXAMFETAMINE,MORPHINE,CHEMBL612,CHEMBL70,3,1,0,4,0.0,0,0.0,0,,,3,4,0,7,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5826,5359272,DEXAMFETAMINE,LEVORPHANOL2,CHEMBL612,CHEMBL592,3,1,0,4,0.0,0,0.0,0,,,3,3,0,6,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+6292,13505,METHAQUALONE,DIPHENOXYLATE,CHEMBL282052,CHEMBL1201294,1,1,0,2,0.0,0,0.0,0,,,1,1,0,2,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+6292,16078,METHAQUALONE,"CANNABIS RESIN, EXTRACTS and TINCTURES",CHEMBL282052,CHEMBL465,1,1,0,2,0.0,0,0.0,0,,,1,7,0,8,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+6292,41693,METHAQUALONE,SUFENTANIL,CHEMBL282052,CHEMBL658,1,1,0,2,0.0,0,0.0,0,,,1,1,0,2,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+6292,446220,METHAQUALONE,COCAINE,CHEMBL282052,CHEMBL370805,1,1,0,2,0.0,0,0.0,0,,,1,4,0,5,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+6292,5284569,METHAQUALONE,HYDROCODONE,CHEMBL282052,CHEMBL1457,1,1,0,2,0.0,0,0.0,0,,,1,2,0,3,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+6292,5284570,METHAQUALONE,HYDROMORPHONE,CHEMBL282052,CHEMBL398707,1,1,0,2,0.0,0,0.0,0,,,1,3,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+6292,5284603,METHAQUALONE,OXYCODONE,CHEMBL282052,CHEMBL656,1,1,0,2,0.0,0,0.0,0,,,1,1,0,2,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+6292,5284604,METHAQUALONE,OXYMORPHONE,CHEMBL282052,CHEMBL963,1,1,0,2,0.0,0,0.0,0,,,1,3,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+6292,5288826,METHAQUALONE,MORPHINE,CHEMBL282052,CHEMBL70,1,1,0,2,0.0,0,0.0,0,,,1,4,0,5,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+6292,5359272,METHAQUALONE,LEVORPHANOL2,CHEMBL282052,CHEMBL592,1,1,0,2,0.0,0,0.0,0,,,1,3,0,4,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+13505,16078,DIPHENOXYLATE,"CANNABIS RESIN, EXTRACTS and TINCTURES",CHEMBL1201294,CHEMBL465,1,1,0,2,0.0,0,0.0,0,,,1,7,0,8,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+13505,41693,DIPHENOXYLATE,SUFENTANIL,CHEMBL1201294,CHEMBL658,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,False,False,analysis-calculated from frozen target IDs
+13505,446220,DIPHENOXYLATE,COCAINE,CHEMBL1201294,CHEMBL370805,1,1,0,2,0.0,0,0.0,0,,,1,4,0,5,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+13505,5284569,DIPHENOXYLATE,HYDROCODONE,CHEMBL1201294,CHEMBL1457,1,1,0,2,0.0,0,0.0,0,,,1,2,1,2,0.5,1/2,1.0,1,CHEMBL233,Mu-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+13505,5284570,DIPHENOXYLATE,HYDROMORPHONE,CHEMBL1201294,CHEMBL398707,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,1,3,1,3,0.3333333333333333,1/3,1.0,1,CHEMBL233,Mu-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+13505,5284603,DIPHENOXYLATE,OXYCODONE,CHEMBL1201294,CHEMBL656,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,False,False,analysis-calculated from frozen target IDs
+13505,5284604,DIPHENOXYLATE,OXYMORPHONE,CHEMBL1201294,CHEMBL963,1,1,0,2,0.0,0,0.0,0,,,1,3,1,3,0.3333333333333333,1/3,1.0,1,CHEMBL233,Mu-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+13505,5288826,DIPHENOXYLATE,MORPHINE,CHEMBL1201294,CHEMBL70,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,1,4,1,4,0.25,1/4,1.0,1,CHEMBL233,Mu-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+13505,5359272,DIPHENOXYLATE,LEVORPHANOL2,CHEMBL1201294,CHEMBL592,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,1,3,1,3,0.3333333333333333,1/3,1.0,1,CHEMBL233,Mu-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+16078,41693,"CANNABIS RESIN, EXTRACTS and TINCTURES",SUFENTANIL,CHEMBL465,CHEMBL658,1,1,0,2,0.0,0,0.0,0,,,7,1,0,8,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+16078,446220,"CANNABIS RESIN, EXTRACTS and TINCTURES",COCAINE,CHEMBL465,CHEMBL370805,1,1,0,2,0.0,0,0.0,0,,,7,4,0,11,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+16078,5284569,"CANNABIS RESIN, EXTRACTS and TINCTURES",HYDROCODONE,CHEMBL465,CHEMBL1457,1,1,0,2,0.0,0,0.0,0,,,7,2,0,9,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+16078,5284570,"CANNABIS RESIN, EXTRACTS and TINCTURES",HYDROMORPHONE,CHEMBL465,CHEMBL398707,1,1,0,2,0.0,0,0.0,0,,,7,3,0,10,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+16078,5284603,"CANNABIS RESIN, EXTRACTS and TINCTURES",OXYCODONE,CHEMBL465,CHEMBL656,1,1,0,2,0.0,0,0.0,0,,,7,1,0,8,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+16078,5284604,"CANNABIS RESIN, EXTRACTS and TINCTURES",OXYMORPHONE,CHEMBL465,CHEMBL963,1,1,0,2,0.0,0,0.0,0,,,7,3,0,10,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+16078,5288826,"CANNABIS RESIN, EXTRACTS and TINCTURES",MORPHINE,CHEMBL465,CHEMBL70,1,1,0,2,0.0,0,0.0,0,,,7,4,0,11,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+16078,5359272,"CANNABIS RESIN, EXTRACTS and TINCTURES",LEVORPHANOL2,CHEMBL465,CHEMBL592,1,1,0,2,0.0,0,0.0,0,,,7,3,0,10,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+41693,446220,SUFENTANIL,COCAINE,CHEMBL658,CHEMBL370805,1,1,0,2,0.0,0,0.0,0,,,1,4,0,5,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+41693,5284569,SUFENTANIL,HYDROCODONE,CHEMBL658,CHEMBL1457,1,1,0,2,0.0,0,0.0,0,,,1,2,1,2,0.5,1/2,1.0,1,CHEMBL233,Mu-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+41693,5284570,SUFENTANIL,HYDROMORPHONE,CHEMBL658,CHEMBL398707,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,1,3,1,3,0.3333333333333333,1/3,1.0,1,CHEMBL233,Mu-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+41693,5284603,SUFENTANIL,OXYCODONE,CHEMBL658,CHEMBL656,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,False,False,analysis-calculated from frozen target IDs
+41693,5284604,SUFENTANIL,OXYMORPHONE,CHEMBL658,CHEMBL963,1,1,0,2,0.0,0,0.0,0,,,1,3,1,3,0.3333333333333333,1/3,1.0,1,CHEMBL233,Mu-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+41693,5288826,SUFENTANIL,MORPHINE,CHEMBL658,CHEMBL70,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,1,4,1,4,0.25,1/4,1.0,1,CHEMBL233,Mu-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+41693,5359272,SUFENTANIL,LEVORPHANOL2,CHEMBL658,CHEMBL592,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,1,3,1,3,0.3333333333333333,1/3,1.0,1,CHEMBL233,Mu-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+446220,5284569,COCAINE,HYDROCODONE,CHEMBL370805,CHEMBL1457,1,1,0,2,0.0,0,0.0,0,,,4,2,0,6,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+446220,5284570,COCAINE,HYDROMORPHONE,CHEMBL370805,CHEMBL398707,1,1,0,2,0.0,0,0.0,0,,,4,3,0,7,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+446220,5284603,COCAINE,OXYCODONE,CHEMBL370805,CHEMBL656,1,1,0,2,0.0,0,0.0,0,,,4,1,0,5,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+446220,5284604,COCAINE,OXYMORPHONE,CHEMBL370805,CHEMBL963,1,1,0,2,0.0,0,0.0,0,,,4,3,0,7,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+446220,5288826,COCAINE,MORPHINE,CHEMBL370805,CHEMBL70,1,1,0,2,0.0,0,0.0,0,,,4,4,0,8,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+446220,5359272,COCAINE,LEVORPHANOL2,CHEMBL370805,CHEMBL592,1,1,0,2,0.0,0,0.0,0,,,4,3,0,7,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+5284569,5284570,HYDROCODONE,HYDROMORPHONE,CHEMBL1457,CHEMBL398707,1,1,0,2,0.0,0,0.0,0,,,2,3,2,3,0.6666666666666666,2/3,1.0,1,CHEMBL233;CHEMBL237,Mu-type opioid receptor; Kappa-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+5284569,5284603,HYDROCODONE,OXYCODONE,CHEMBL1457,CHEMBL656,1,1,0,2,0.0,0,0.0,0,,,2,1,1,2,0.5,1/2,1.0,1,CHEMBL233,Mu-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+5284569,5284604,HYDROCODONE,OXYMORPHONE,CHEMBL1457,CHEMBL963,1,1,1,1,1.0,1,1.0,1,CHEMBL2095181,Opioid receptors; mu/kappa/delta,2,3,2,3,0.6666666666666666,2/3,1.0,1,CHEMBL233;CHEMBL237,Mu-type opioid receptor; Kappa-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+5284569,5288826,HYDROCODONE,MORPHINE,CHEMBL1457,CHEMBL70,1,1,0,2,0.0,0,0.0,0,,,2,4,2,4,0.5,1/2,1.0,1,CHEMBL233;CHEMBL237,Mu-type opioid receptor; Kappa-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+5284569,5359272,HYDROCODONE,LEVORPHANOL2,CHEMBL1457,CHEMBL592,1,1,0,2,0.0,0,0.0,0,,,2,3,2,3,0.6666666666666666,2/3,1.0,1,CHEMBL233;CHEMBL237,Mu-type opioid receptor; Kappa-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+5284570,5284603,HYDROMORPHONE,OXYCODONE,CHEMBL398707,CHEMBL656,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,3,1,1,3,0.3333333333333333,1/3,1.0,1,CHEMBL233,Mu-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+5284570,5284604,HYDROMORPHONE,OXYMORPHONE,CHEMBL398707,CHEMBL963,1,1,0,2,0.0,0,0.0,0,,,3,3,3,3,1.0,1,1.0,1,CHEMBL233;CHEMBL236;CHEMBL237,Mu-type opioid receptor; Delta-type opioid receptor; Kappa-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+5284570,5288826,HYDROMORPHONE,MORPHINE,CHEMBL398707,CHEMBL70,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,3,4,3,4,0.75,3/4,1.0,1,CHEMBL233;CHEMBL236;CHEMBL237,Mu-type opioid receptor; Delta-type opioid receptor; Kappa-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+5284570,5359272,HYDROMORPHONE,LEVORPHANOL2,CHEMBL398707,CHEMBL592,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,3,3,3,3,1.0,1,1.0,1,CHEMBL233;CHEMBL236;CHEMBL237,Mu-type opioid receptor; Delta-type opioid receptor; Kappa-type opioid receptor,False,False,analysis-calculated from frozen target IDs
+5284603,5284604,OXYCODONE,OXYMORPHONE,CHEMBL656,CHEMBL963,1,1,0,2,0.0,0,0.0,0,,,1,3,1,3,0.3333333333333333,1/3,1.0,1,CHEMBL233,Mu-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+5284603,5288826,OXYCODONE,MORPHINE,CHEMBL656,CHEMBL70,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,1,4,1,4,0.25,1/4,1.0,1,CHEMBL233,Mu-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+5284603,5359272,OXYCODONE,LEVORPHANOL2,CHEMBL656,CHEMBL592,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,1,3,1,3,0.3333333333333333,1/3,1.0,1,CHEMBL233,Mu-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+5284604,5288826,OXYMORPHONE,MORPHINE,CHEMBL963,CHEMBL70,1,1,0,2,0.0,0,0.0,0,,,3,4,3,4,0.75,3/4,1.0,1,CHEMBL233;CHEMBL236;CHEMBL237,Mu-type opioid receptor; Delta-type opioid receptor; Kappa-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+5284604,5359272,OXYMORPHONE,LEVORPHANOL2,CHEMBL963,CHEMBL592,1,1,0,2,0.0,0,0.0,0,,,3,3,3,3,1.0,1,1.0,1,CHEMBL233;CHEMBL236;CHEMBL237,Mu-type opioid receptor; Delta-type opioid receptor; Kappa-type opioid receptor,True,True,analysis-calculated from frozen target IDs
+5288826,5359272,MORPHINE,LEVORPHANOL2,CHEMBL70,CHEMBL592,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,4,3,3,4,0.75,3/4,1.0,1,CHEMBL233;CHEMBL236;CHEMBL237,Mu-type opioid receptor; Delta-type opioid receptor; Kappa-type opioid receptor,True,True,analysis-calculated from frozen target IDs

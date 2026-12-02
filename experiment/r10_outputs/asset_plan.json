@@ -1,0 +1,44 @@
+{
+  "figures": [
+    {
+      "id": "figure01",
+      "number": 1,
+      "path": "experiment/r10_outputs/Figure1_identifier_connections.png",
+      "section": "Data sources and identifier linking",
+      "script": "experiment/plot_figures.py"
+    },
+    {
+      "id": "figure02",
+      "number": 2,
+      "path": "experiment/r10_outputs/Figure2_screening.png",
+      "section": "Directly calculated screening",
+      "script": "experiment/plot_figures.py"
+    },
+    {
+      "id": "figure03",
+      "number": 3,
+      "path": "experiment/r10_outputs/Figure3_human_cotherapy.png",
+      "section": "Human coadministration",
+      "script": "experiment/plot_figures.py"
+    },
+    {
+      "id": "figure04",
+      "number": 4,
+      "path": "experiment/r10_outputs/Figure4_CYP2C19_emergence.png",
+      "section": "Metabolism, psychiatric relevance and individual differences",
+      "script": "experiment/plot_figures.py"
+    }
+  ],
+  "tables": [
+    {
+      "id": "table01",
+      "number": 1,
+      "path": "experiment/r10_outputs/Table1_database_extraction.csv"
+    },
+    {
+      "id": "table02",
+      "number": 2,
+      "path": "experiment/r10_outputs/Table2_evidence_synthesis.csv"
+    }
+  ]
+}

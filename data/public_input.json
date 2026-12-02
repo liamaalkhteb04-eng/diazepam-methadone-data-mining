@@ -1,0 +1,301 @@
+{
+  "label": "PUBLIC_COPY_NOT_THE_ORIGINAL_HISTORICAL_REQUEST",
+  "not_transmitted_to_Solar": true,
+  "original_request_payload_omitted": true,
+  "original_request_SHA256": "1e19486d21c59a9b522480e14df96f9f136789f301457f0ecfdabc23c2c5e91a",
+  "actual_writing_prompt": "You are Solar Pro 4. Write the final concise English scientific report as ONLY schema-conforming JSON. Copy expected_facts.json exactly to verification. Use the supplied prior Solar-authored manuscript as the baseline; retain its title and subtitle. No abstract. Keep the five section headings. All final paragraphs and captions must be authored by you; retain correct baseline wording where useful. Aim for 8 pages INCLUDING references: no repeated data lists; body at most 900 words; concise captions. Figures 1,2,3,4 and Tables 1,2 each exactly once in order and in their assigned section. References are ID-only objects using the frozen registry. Do not invent references, data, individual patients or subgroup sizes.\n\nRevise these specific items:\n1. Opening exactly THREE sentences. First spell out that diazepam+methadone was selected from the course-provided drug list because both human coadministration evidence and linked target records were available [R11]; avoid unexplained 'classroom case'. Second introduce A=approved-drug human mechanism targets and B=eligible experimental human assay targets. Third CONNECT the 59 drugs evaluated in A and 62 in B with the 23 drugs evaluable in BOTH yielding 253 unique pairs, 67 changed exact Jaccard scores and 186 unchanged; case selection preceded comparison. Preserve identifier-join paragraph, Table1 then Figure1 and its scoped caption. Explain elsewhere in the screening method that drugs lacking sufficient evaluable data in either view were excluded from paired comparison, whereas a calculated Jaccard of zero means evaluable target sets with no overlap; missingness was not assigned zero.\n2. Screening keep compact original method, target-ID counting, comparator and wider-B scope. Figure2 caption <=115 words: A target-count dumbbells; B exact Jaccard scatter, star identifies diazepam+methadone ONE of the 173 pairs at (0,0), not the whole group; diamond ONE methadone+diphenoxylate pair; coordinate labels count coincident pairs; C zero-under-both 173/253=68.38%, equal-positive 13/253=5.14%, changed 67/253=26.48%;173+13=186 unchanged. After figure use original target-count interpretation and no other-pair clinical risk inference, and ADD exactly ONE short sentence giving actual direction counts: B>A for29 pairs, B<A for38 pairs (29+38=67). No new ranking table.\n3. Human study [R11/PMID16702892] verified RANDOMIZED, DOUBLE-BLIND CROSSOVER. Use those three design descriptors in BOTH body and Figure3 caption. Same eight methadone-maintained patients, added placebo, diazepam10/20mg. Figure3 points mean, vertical error bars SD; peak change from predose baseline, sedation mm and reaction time %, only20mgRT transcribedP<.05 vsplacebo; unmarked sedation not evidence of no effect. Preserve source state ONCE in Figure3 caption: existing six-cell Table3 transcription; original was not newly checked. Do not claim a new full-table check. Add ONE sentence distinguishing official product-label respiratory-depression warnings [R36,R37] from this report's compared sedation/reaction-time endpoints [R11]. The abstract DOES list respiratory rate and peripheral pO2; do not claim respiration was unmeasured or absent from the whole study. Keep reviewed-material driving/daily-function and clinical-importance-threshold limit concise.\n4. In metabolism/psychiatric/individual-differences section keep metabolic shared-substrate2/union5 (CYP2C19/CYP3A4), no inferred inhibition, small PK studies and single-drug genotype scope. Replace long psychiatric paragraph with THREE consecutive compact labeled paragraphs (no new table), each starting its gene–disorder case. Make type, measured outcome and independent study count visible:\nOPRM1–opioid use disorder: human GWAS susceptibility, OUD cases versus opioid-exposed controls [R20/PMID32492095], ONE cited primary human genetic publication reporting a GWAS meta-analysis and TWO independent replication samples; do not mislabel it as one cohort. Count publications separately from cohorts. Not administered-drug effects.\nGABRA1/GABRG2–insomnia: human insomnia GWAS association annotations, TWO gene annotations from ONE same original study [R38/PMID35835914], no independent replication or proven causal gene assignment.\nGABRG2–anxiety disorder: ONE literature text-mining record from an autism REVIEW [R39/PMID39350903], ONE review document, ZERO independent primary anxiety-association studies established by this record. Not a direct patient experiment. These three records do not estimate genotype-specific adverse-event risk during diazepam+methadone co-use. If space allows preserve OPRM1 anxiety literature-only and mouse GABRB3-insomnia source qualification in one brief sentence; do not distract from the three cases.\nPlace reduced Table2 (only metabolic/PGx numerical findings; no emergence-number repetition) then compact Figure4 in this section. Figure4 caption <=85words: CYP2C19 PM(two variants:*2/*2,*2/*3,*3/*3) vsEM(*1/*1); point=median, horizontal line=IQR(25th–75th percentile);18(13–21)vs10(8–12)MINUTES [R10/PMID16338280]. Study included63Japanese surgical patients undergoing general anesthesia with OTHER anesthetic agents, not diazepam+methadone; no isolated diazepam effect. IM is not plotted; do not infer group sample sizes. Clearance uncertainty type remains unverified; no SD/CI claim for it.\n5. Preserve the baseline core conclusions: pharmacodynamic hypothesis from GABA-A and mu/OPRM1 actions, not demonstrated synergy; actual same-eight-person observations; no diazepam-alone condition or expected-additivity benchmark, so methadone incremental contribution and additive vs supra-additive cannot be isolated. Exactly3conclusion paragraphs with evidence_role hypothesis,observation,scope; scope ONE sentence <=35words. Final English should be natural, concise, direct reader-facing scientific text, no editing/review process commentary. All numerical findings must agree with supplied verified sources. No GitHub action.\n\nFINAL TARGETED PRESERVATION: Carry over the baseline title, subtitle, identifier-link paragraph, Figure1caption and its OT explanation, and ALL THREE conclusion paragraphs VERBATIM. Keep the baseline screening method and two-sentence linked-panel interpretation, appending only the requested missing-data/zero distinction and ONE direction-count sentence. The whole-cohort actual-drug functional-convergence percentile remains uncalculated; keep that scope in one short screening sentence rather than inventing a number. In the human study randomization concerns the additional placebo/diazepam conditions, not allocation of patients to methadone versus buprenorphine groups. Preserve clinical six-cell facts and one caption-only source limitation. The new Figure4 MUST have a concise Solar-authored caption specifying median points/horizontal IQR, minute units, other anesthetic agents, study-total63 and no methadone; never use mean/SD/CI for that emergence plot. All writing is scientific content, without sentences about editing, source audits, not repeating values, or where caveats are located. Keep Table2caption short; its rendered data already give numerical metabolism/PK facts, so avoid repeating them all in paragraphs. The three psychiatric cases can each be 1?2 compact sentences; distinguish one publication from multiple replication samples.\n",
+  "public_fact_summary": {
+    "label": "PUBLIC_COPY: own short summaries and verified facts; no source abstracts or original course notice",
+    "records": [
+      {
+        "id": "PMID16338280",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16338280/",
+        "type": "verified numerical facts; own summary",
+        "summary": "A 63-person Japanese surgical study compared CYP2C19 groups during general anesthesia. PM and EM emergence medians were 18 and 10 minutes; IQRs were 13–21 and 8–12. Other anesthetic agents were used. This was not methadone coadministration.",
+        "statistic": "median; 25th–75th percentile",
+        "figure_input": "data/CYP2C19_emergence_verified.csv",
+        "clearance_uncertainty_type": "unverified"
+      },
+      {
+        "id": "PMID16702892",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16702892/",
+        "type": "group summary transcription; own summary",
+        "summary": "Eight methadone-maintained participants experienced added placebo and diazepam10/20mg in a randomized double-blind crossover. The retained Table3 transcription describes sedation and reaction-time group summaries; only20mg reaction time is marked versus placebo. The original table was not newly checked.",
+        "input": "data/inputs/clinical.csv",
+        "original_Table3_newly_checked": false
+      },
+      {
+        "id": "PMID32492095",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32492095/",
+        "type": "human GWAS; own summary",
+        "summary": "A human OUD susceptibility publication compares affected people with opioid-exposed controls and reports two replication samples. It does not measure genotype-specific diazepam–methadone adverse effects.",
+        "selected_publications": 1,
+        "replication_samples_within_publication": 2
+      },
+      {
+        "id": "PMID35835914",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35835914/",
+        "type": "GWAS annotation provenance; own summary",
+        "summary": "The retained GABRA1 and GABRG2 insomnia annotations refer to the same original GWAS publication. Two gene annotations do not constitute two independent studies.",
+        "gene_annotations": 2,
+        "original_publications": 1
+      },
+      {
+        "id": "PMID39350903",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39350903/",
+        "type": "review text-mining provenance; own summary",
+        "summary": "The GABRG2 anxiety-term record is text mining of an autism review. This record supplies no independent primary anxiety-association experiment.",
+        "review_documents": 1,
+        "primary_anxiety_studies_established_by_record": 0
+      },
+      {
+        "id": "PMID26389554",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26389554/",
+        "type": "single-drug pharmacokinetics; own summary",
+        "summary": "Healthy-adult CYP2B6 genotype comparisons concern methadone enantiomer exposure and clearance, not a controlled diazepam pair or patient-specific co-use harm rate."
+      },
+      {
+        "id": "PMID3096681",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3096681/",
+        "type": "PK abstract review facts; own summary",
+        "summary": "The retained small human pharmacokinetic comparison did not establish a clear coadministration PK change. Absence of a detected difference is not equivalence."
+      },
+      {
+        "id": "PMID7056020",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7056020/",
+        "type": "PK abstract review facts; own summary",
+        "summary": "The retained small human PK study is used to assess a metabolic hypothesis, not prove no interaction or estimate clinical risk."
+      },
+      {
+        "id": "PMID11742254",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11742254/",
+        "type": "animal annotation context; own summary",
+        "summary": "The cited oleamide experiment concerns mice; its annotation is not a verified human insomnia susceptibility result."
+      },
+      {
+        "id": "DailyMed-R36-R37",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/",
+        "type": "label interpretation; own summary",
+        "summary": "Diazepam-related GABA inhibition and methadone mu-opioid agonism support a CNS-effect hypothesis. Class co-use warnings do not establish the mechanism of the reaction-time observation."
+      },
+      {
+        "id": "OpenTargets-snapshot-20261122",
+        "url": "https://platform.opentargets.org/",
+        "type": "own derived matrix",
+        "summary": "The four-gene, five-term matrix separates clinical/drug-source annotations from retained genetic or literature evidence. It is not a patient-level causal model or a whole-cohort actual-drug functional percentile."
+      }
+    ]
+  },
+  "reported_facts": {
+    "input_version": "r13_revision_20261202",
+    "common_drugs": 23,
+    "pairs": 253,
+    "changed_scores": 67,
+    "unchanged_scores": 186,
+    "increases": 29,
+    "decreases": 38,
+    "center_A_shared": 0,
+    "center_B_shared": 0,
+    "center_A_Jaccard": 0.0,
+    "center_B_Jaccard": 0.0,
+    "diazepam_A_targets": 1,
+    "diazepam_B_targets": 13,
+    "methadone_A_targets": 1,
+    "methadone_B_targets": 1,
+    "same_human_participants": 8,
+    "same_conditions": [
+      "added placebo",
+      "added diazepam10mg",
+      "added diazepam20mg"
+    ],
+    "score_change_is_rank_change": false,
+    "target_nonoverlap_proves_independent_pathways": false,
+    "synergy_established": false,
+    "additive_vs_supra_additive_distinguishable": false,
+    "genotype_specific_cotherapy_risk_estimated": false,
+    "whole_cohort_actual_drug_functional_percentile": null,
+    "original_Table3_newly_checked": false,
+    "clinical_cells": [
+      {
+        "measure": "VAS sedation",
+        "dose_mg": 0,
+        "mean": 34.0,
+        "sd": 28.0,
+        "unit": "mm",
+        "p_vs_placebo": "reference"
+      },
+      {
+        "measure": "VAS sedation",
+        "dose_mg": 10,
+        "mean": 46.0,
+        "sd": 30.0,
+        "unit": "mm",
+        "p_vs_placebo": "unmarked"
+      },
+      {
+        "measure": "VAS sedation",
+        "dose_mg": 20,
+        "mean": 56.0,
+        "sd": 30.0,
+        "unit": "mm",
+        "p_vs_placebo": "unmarked"
+      },
+      {
+        "measure": "Reaction time",
+        "dose_mg": 0,
+        "mean": 4.6,
+        "sd": 6.5,
+        "unit": "%",
+        "p_vs_placebo": "reference"
+      },
+      {
+        "measure": "Reaction time",
+        "dose_mg": 10,
+        "mean": 14.0,
+        "sd": 13.6,
+        "unit": "%",
+        "p_vs_placebo": "unmarked"
+      },
+      {
+        "measure": "Reaction time",
+        "dose_mg": 20,
+        "mean": 34.0,
+        "sd": 22.0,
+        "unit": "%",
+        "p_vs_placebo": "P<0.05"
+      }
+    ],
+    "shared_CYP": [
+      "CYP2C19",
+      "CYP3A4"
+    ],
+    "shared_enzymes": 2,
+    "union_enzymes": 5,
+    "query_scope": {
+      "CYP": 15,
+      "UGT": 11,
+      "transporters": 15
+    },
+    "methadone_OPRM1_binding_action_supported": true,
+    "OPRM1_sedation_experiment_actual_drug": "morphine",
+    "full_methadone_OPRM1_sedation_chain_verified": false,
+    "OT_queried_terms": 5,
+    "OT_gene_term_cells": 20,
+    "OT_all_source_positive_cells": 17,
+    "OT_after_exclusion_positive_cells": 9,
+    "matched_patient_points_available": false,
+    "CYP2C19_clearance_uncertainty_type_verified": false,
+    "both_zero_pairs": 173,
+    "equal_positive_pairs": 13,
+    "changed_pairs": 67,
+    "screening_categories": [
+      {
+        "category": "both_zero",
+        "English_label": "Zero under both A and B",
+        "pairs": 173,
+        "denominator_pairs": 253,
+        "percent": 68.3794466403162,
+        "percent_display": "68.38",
+        "criterion": "A_exact = B_exact = 0"
+      },
+      {
+        "category": "equal_positive",
+        "English_label": "Equal positive scores",
+        "pairs": 13,
+        "denominator_pairs": 253,
+        "percent": 5.138339920948616,
+        "percent_display": "5.14",
+        "criterion": "A_exact = B_exact > 0"
+      },
+      {
+        "category": "score_changed",
+        "English_label": "Score changed",
+        "pairs": 67,
+        "denominator_pairs": 253,
+        "percent": 26.48221343873518,
+        "percent_display": "26.48",
+        "criterion": "A_exact != B_exact"
+      }
+    ],
+    "center_category": "both_zero",
+    "other_pairs_clinically_reviewed_uniformly": false,
+    "driving_or_daily_function_directly_measured_in_reviewed_material": false,
+    "clinical_meaning_threshold_found_in_reviewed_material": false,
+    "CYP2C19_emergence_statistic": "median and IQR",
+    "CYP2C19_emergence_min": {
+      "PM": [
+        18,
+        13,
+        21
+      ],
+      "EM": [
+        10,
+        8,
+        12
+      ]
+    },
+    "human_trial_design": "randomized, double-blind crossover"
+  },
+  "stored_aggregate_scope": {
+    "kind": "PUBLIC_COPY_OF_VERIFIED_AGGREGATES",
+    "source_workbook_included": false,
+    "original_course_rows": 373,
+    "original_unique_CIDs": 320,
+    "original_linked_CID_rows": 243,
+    "raw_inventory_recomputed": false,
+    "table1_frozen_rows": "data/reported/Table1_database_extraction.csv",
+    "table1_scope": "Inventory and original DB-extraction counts are saved verified aggregates; they are not recalculated from an omitted course workbook. Eligible A59/B62, common23, all253pair scores are recalculated from the public target sets.",
+    "derived_summary_origin": "Prior local r13 source-checked analysis; underlying raw documents remain local and are not publicly distributed."
+  },
+  "recomputed_screen": {
+    "kind": "PUBLIC_INPUT_RECOMPUTATION",
+    "categories": [
+      {
+        "category": "both_zero",
+        "English_label": "Zero under both A and B",
+        "pairs": 173,
+        "denominator_pairs": 253,
+        "percent": 68.3794466403162,
+        "percent_display": "68.38",
+        "criterion": "A_exact = B_exact = 0"
+      },
+      {
+        "category": "equal_positive",
+        "English_label": "Equal positive scores",
+        "pairs": 13,
+        "denominator_pairs": 253,
+        "percent": 5.138339920948616,
+        "percent_display": "5.14",
+        "criterion": "A_exact = B_exact > 0"
+      },
+      {
+        "category": "score_changed",
+        "English_label": "Score changed",
+        "pairs": 67,
+        "denominator_pairs": 253,
+        "percent": 26.48221343873518,
+        "percent_display": "26.48",
+        "criterion": "A_exact != B_exact"
+      }
+    ],
+    "common_drugs": 23,
+    "unique_pairs": 253,
+    "duplicate_pairs": 0,
+    "missing_target_ID_sets": 0,
+    "increased": 29,
+    "decreased": 38,
+    "center_shared_A_B": [
+      0,
+      0
+    ],
+    "workbook_used": false
+  },
+  "excluded_raw_content": [
+    "Full373-row course inventory and original workbooks",
+    "Original professor announcement and named-instructor excerpt",
+    "All third-party publication abstracts and full article PDFs/table images",
+    "All participant-level clinical/genotype files",
+    "All original full Solar request bodies and input bundles, including embedded copies",
+    "Private logs, source snapshots and compressed archives"
+  ]
+}

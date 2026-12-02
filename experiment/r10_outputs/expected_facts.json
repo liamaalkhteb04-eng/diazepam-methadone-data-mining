@@ -1,0 +1,150 @@
+{
+  "input_version": "r13_revision_20261202",
+  "common_drugs": 23,
+  "pairs": 253,
+  "changed_scores": 67,
+  "unchanged_scores": 186,
+  "increases": 29,
+  "decreases": 38,
+  "center_A_shared": 0,
+  "center_B_shared": 0,
+  "center_A_Jaccard": 0.0,
+  "center_B_Jaccard": 0.0,
+  "diazepam_A_targets": 1,
+  "diazepam_B_targets": 13,
+  "methadone_A_targets": 1,
+  "methadone_B_targets": 1,
+  "same_human_participants": 8,
+  "same_conditions": [
+    "added placebo",
+    "added diazepam10mg",
+    "added diazepam20mg"
+  ],
+  "score_change_is_rank_change": false,
+  "target_nonoverlap_proves_independent_pathways": false,
+  "synergy_established": false,
+  "additive_vs_supra_additive_distinguishable": false,
+  "genotype_specific_cotherapy_risk_estimated": false,
+  "whole_cohort_actual_drug_functional_percentile": null,
+  "original_Table3_newly_checked": false,
+  "clinical_cells": [
+    {
+      "measure": "VAS sedation",
+      "dose_mg": 0,
+      "mean": 34.0,
+      "sd": 28.0,
+      "unit": "mm",
+      "p_vs_placebo": "reference"
+    },
+    {
+      "measure": "VAS sedation",
+      "dose_mg": 10,
+      "mean": 46.0,
+      "sd": 30.0,
+      "unit": "mm",
+      "p_vs_placebo": "unmarked"
+    },
+    {
+      "measure": "VAS sedation",
+      "dose_mg": 20,
+      "mean": 56.0,
+      "sd": 30.0,
+      "unit": "mm",
+      "p_vs_placebo": "unmarked"
+    },
+    {
+      "measure": "Reaction time",
+      "dose_mg": 0,
+      "mean": 4.6,
+      "sd": 6.5,
+      "unit": "%",
+      "p_vs_placebo": "reference"
+    },
+    {
+      "measure": "Reaction time",
+      "dose_mg": 10,
+      "mean": 14.0,
+      "sd": 13.6,
+      "unit": "%",
+      "p_vs_placebo": "unmarked"
+    },
+    {
+      "measure": "Reaction time",
+      "dose_mg": 20,
+      "mean": 34.0,
+      "sd": 22.0,
+      "unit": "%",
+      "p_vs_placebo": "P<0.05"
+    }
+  ],
+  "shared_CYP": [
+    "CYP2C19",
+    "CYP3A4"
+  ],
+  "shared_enzymes": 2,
+  "union_enzymes": 5,
+  "query_scope": {
+    "CYP": 15,
+    "UGT": 11,
+    "transporters": 15
+  },
+  "methadone_OPRM1_binding_action_supported": true,
+  "OPRM1_sedation_experiment_actual_drug": "morphine",
+  "full_methadone_OPRM1_sedation_chain_verified": false,
+  "OT_queried_terms": 5,
+  "OT_gene_term_cells": 20,
+  "OT_all_source_positive_cells": 17,
+  "OT_after_exclusion_positive_cells": 9,
+  "matched_patient_points_available": false,
+  "CYP2C19_clearance_uncertainty_type_verified": false,
+  "both_zero_pairs": 173,
+  "equal_positive_pairs": 13,
+  "changed_pairs": 67,
+  "screening_categories": [
+    {
+      "category": "both_zero",
+      "English_label": "Zero under both A and B",
+      "pairs": 173,
+      "denominator_pairs": 253,
+      "percent": 68.3794466403162,
+      "percent_display": "68.38",
+      "criterion": "A_exact = B_exact = 0"
+    },
+    {
+      "category": "equal_positive",
+      "English_label": "Equal positive scores",
+      "pairs": 13,
+      "denominator_pairs": 253,
+      "percent": 5.138339920948616,
+      "percent_display": "5.14",
+      "criterion": "A_exact = B_exact > 0"
+    },
+    {
+      "category": "score_changed",
+      "English_label": "Score changed",
+      "pairs": 67,
+      "denominator_pairs": 253,
+      "percent": 26.48221343873518,
+      "percent_display": "26.48",
+      "criterion": "A_exact != B_exact"
+    }
+  ],
+  "center_category": "both_zero",
+  "other_pairs_clinically_reviewed_uniformly": false,
+  "driving_or_daily_function_directly_measured_in_reviewed_material": false,
+  "clinical_meaning_threshold_found_in_reviewed_material": false,
+  "CYP2C19_emergence_statistic": "median and IQR",
+  "CYP2C19_emergence_min": {
+    "PM": [
+      18,
+      13,
+      21
+    ],
+    "EM": [
+      10,
+      8,
+      12
+    ]
+  },
+  "human_trial_design": "randomized, double-blind crossover"
+}

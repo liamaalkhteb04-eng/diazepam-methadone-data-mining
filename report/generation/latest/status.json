@@ -1,0 +1,32 @@
+{
+  "input_version": "r13_revision_20261202",
+  "requested_model": "solar-pro4-260806",
+  "endpoint": "https://api.upstage.ai/v1/chat/completions",
+  "request_sha256": "1e19486d21c59a9b522480e14df96f9f136789f301457f0ecfdabc23c2c5e91a",
+  "started_at": "2026-12-02T06:28:57.466510+00:00",
+  "api_key_value_logged": false,
+  "retries": 0,
+  "request_sent": true,
+  "http_status": 200,
+  "elapsed_seconds": 57.39,
+  "returned_model": "solar-pro4-260806",
+  "usage": {
+    "prompt_tokens": 59253,
+    "completion_tokens": 4031,
+    "total_tokens": 63284,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "response_sha256": "a49895837600929cd7b26d42ebed59b44f5303722f1e30838b0681aa5c0b14cb",
+  "finish_reason": "stop",
+  "status": "success",
+  "completed_at": "2026-12-02T06:29:54.874976+00:00"
+}

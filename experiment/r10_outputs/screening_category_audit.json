@@ -1,0 +1,43 @@
+{
+  "kind": "PUBLIC_INPUT_RECOMPUTATION",
+  "categories": [
+    {
+      "category": "both_zero",
+      "English_label": "Zero under both A and B",
+      "pairs": 173,
+      "denominator_pairs": 253,
+      "percent": 68.3794466403162,
+      "percent_display": "68.38",
+      "criterion": "A_exact = B_exact = 0"
+    },
+    {
+      "category": "equal_positive",
+      "English_label": "Equal positive scores",
+      "pairs": 13,
+      "denominator_pairs": 253,
+      "percent": 5.138339920948616,
+      "percent_display": "5.14",
+      "criterion": "A_exact = B_exact > 0"
+    },
+    {
+      "category": "score_changed",
+      "English_label": "Score changed",
+      "pairs": 67,
+      "denominator_pairs": 253,
+      "percent": 26.48221343873518,
+      "percent_display": "26.48",
+      "criterion": "A_exact != B_exact"
+    }
+  ],
+  "common_drugs": 23,
+  "unique_pairs": 253,
+  "duplicate_pairs": 0,
+  "missing_target_ID_sets": 0,
+  "increased": 29,
+  "decreased": 38,
+  "center_shared_A_B": [
+    0,
+    0
+  ],
+  "workbook_used": false
+}

@@ -1,0 +1,38 @@
+{
+  "artifact_SHA256": {
+    "Figure1_identifier_connections.png": "32ff1e8254250465d2c4da1c82b39e9fb335246b838ad00bc433b44276694f07",
+    "Figure2_screening.png": "0cecdf210f3a46ae79d8131e5495f0316f744e6311c63ebae07e388141b2e122",
+    "Figure3_human_cotherapy.png": "4e7df0961ae084744eaffd17536c22562c9f04758578edd696c7667e6c1487da",
+    "Figure4_CYP2C19_emergence.png": "645ff31a0163e51d0bb037152957b27f8272f9a4c91794a3178213d092154218",
+    "screening_pairs.csv": "01bec96bd0e7db945950159fab9b249730af7f434b316e242658e6f616a772e6",
+    "screening_coordinates.csv": "8541c295f9f121159784b479e6e60d548981adf544ef24ee3d716bf0d761405e",
+    "screening_categories.csv": "e6fab9c5f3fb2a79fe7012c47c16106a870f5d101e3af4e9bca214a083d25c77",
+    "Table1_database_extraction.csv": "04ff526b9e718ec97c81a1f4493fc17b8578f6f63d31bafb855462527cab0c2b",
+    "Table2_evidence_synthesis.csv": "b9be7ac4acbd9207e05d6413b7d7400dab20b89de111e407ed37114e9ea8d514",
+    "CYP2C19_emergence_verified.csv": "53f0a93a35b293817d52f24c7fa9fe8262c5fd6935be8fd51e7b3b68ddfd8a48"
+  },
+  "counts": {
+    "A_drugs": 59,
+    "B_drugs": 62,
+    "common_drugs": 23,
+    "pairs": 253,
+    "both_zero": 173,
+    "equal_positive": 13,
+    "changed": 67,
+    "increased": 29,
+    "decreased": 38
+  },
+  "emergence": {
+    "PM": [
+      18,
+      13,
+      21
+    ],
+    "EM": [
+      10,
+      8,
+      12
+    ]
+  },
+  "source_report_pages": 8
+}

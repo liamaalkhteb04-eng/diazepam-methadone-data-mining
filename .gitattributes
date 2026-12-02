@@ -1,0 +1,5 @@
+# Preserve the verified file bytes across Windows/Linux checkouts.
+* -text
+*.pdf binary
+*.docx binary
+*.png binary

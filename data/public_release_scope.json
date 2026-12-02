@@ -1,0 +1,16 @@
+{
+  "label": "PUBLIC COPY, not the original private Solar input",
+  "excluded": [
+    "Full373-row course inventory and original workbooks",
+    "Original professor announcement and named-instructor excerpt",
+    "All third-party publication abstracts and full article PDFs/table images",
+    "All participant-level clinical/genotype files",
+    "All original full Solar request bodies and input bundles, including embedded copies",
+    "Private logs, source snapshots and compressed archives"
+  ],
+  "retained": "Own calculations, database target identifiers, aggregate clinical statistics, own brief source summaries, unchanged actual writing prompt/rules, stored model response, source hashes, final unchanged reports",
+  "first_commit_must_contain_only_public_copy": true,
+  "local_originals_preserved": true,
+  "report_rewritten": false,
+  "new_Solar_requests": 0
+}

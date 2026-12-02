@@ -1,0 +1,3 @@
+﻿role,cid_a,cid_b,drug_a,drug_b,chembl_a,chembl_b,A_n_a,A_n_b,A_shared,A_union,A_jaccard,A_jaccard_exact,A_overlap,A_overlap_exact,A_shared_ids,A_shared_names,B_n_a,B_n_b,B_shared,B_union,B_jaccard,B_jaccard_exact,B_overlap,B_overlap_exact,B_shared_ids,B_shared_names,changed_exact,changed_original_float,value_origin
+center,3016,4095,DIAZEPAM,METHADONE,CHEMBL12,CHEMBL651,1,1,0,2,0.0,0,0.0,0,,,13,1,0,14,0.0,0,0.0,0,,,False,False,analysis-calculated from frozen target IDs
+overlap_example,4095,13505,METHADONE,DIPHENOXYLATE,CHEMBL651,CHEMBL1201294,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,1,1,1,1,1.0,1,1.0,1,CHEMBL233,Mu-type opioid receptor,False,False,analysis-calculated from frozen target IDs

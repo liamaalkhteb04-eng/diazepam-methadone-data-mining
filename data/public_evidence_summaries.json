@@ -1,0 +1,82 @@
+{
+  "label": "PUBLIC_COPY: own short summaries and verified facts; no source abstracts or original course notice",
+  "records": [
+    {
+      "id": "PMID16338280",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16338280/",
+      "type": "verified numerical facts; own summary",
+      "summary": "A 63-person Japanese surgical study compared CYP2C19 groups during general anesthesia. PM and EM emergence medians were 18 and 10 minutes; IQRs were 13–21 and 8–12. Other anesthetic agents were used. This was not methadone coadministration.",
+      "statistic": "median; 25th–75th percentile",
+      "figure_input": "data/CYP2C19_emergence_verified.csv",
+      "clearance_uncertainty_type": "unverified"
+    },
+    {
+      "id": "PMID16702892",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16702892/",
+      "type": "group summary transcription; own summary",
+      "summary": "Eight methadone-maintained participants experienced added placebo and diazepam10/20mg in a randomized double-blind crossover. The retained Table3 transcription describes sedation and reaction-time group summaries; only20mg reaction time is marked versus placebo. The original table was not newly checked.",
+      "input": "data/inputs/clinical.csv",
+      "original_Table3_newly_checked": false
+    },
+    {
+      "id": "PMID32492095",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32492095/",
+      "type": "human GWAS; own summary",
+      "summary": "A human OUD susceptibility publication compares affected people with opioid-exposed controls and reports two replication samples. It does not measure genotype-specific diazepam–methadone adverse effects.",
+      "selected_publications": 1,
+      "replication_samples_within_publication": 2
+    },
+    {
+      "id": "PMID35835914",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35835914/",
+      "type": "GWAS annotation provenance; own summary",
+      "summary": "The retained GABRA1 and GABRG2 insomnia annotations refer to the same original GWAS publication. Two gene annotations do not constitute two independent studies.",
+      "gene_annotations": 2,
+      "original_publications": 1
+    },
+    {
+      "id": "PMID39350903",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39350903/",
+      "type": "review text-mining provenance; own summary",
+      "summary": "The GABRG2 anxiety-term record is text mining of an autism review. This record supplies no independent primary anxiety-association experiment.",
+      "review_documents": 1,
+      "primary_anxiety_studies_established_by_record": 0
+    },
+    {
+      "id": "PMID26389554",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26389554/",
+      "type": "single-drug pharmacokinetics; own summary",
+      "summary": "Healthy-adult CYP2B6 genotype comparisons concern methadone enantiomer exposure and clearance, not a controlled diazepam pair or patient-specific co-use harm rate."
+    },
+    {
+      "id": "PMID3096681",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3096681/",
+      "type": "PK abstract review facts; own summary",
+      "summary": "The retained small human pharmacokinetic comparison did not establish a clear coadministration PK change. Absence of a detected difference is not equivalence."
+    },
+    {
+      "id": "PMID7056020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7056020/",
+      "type": "PK abstract review facts; own summary",
+      "summary": "The retained small human PK study is used to assess a metabolic hypothesis, not prove no interaction or estimate clinical risk."
+    },
+    {
+      "id": "PMID11742254",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11742254/",
+      "type": "animal annotation context; own summary",
+      "summary": "The cited oleamide experiment concerns mice; its annotation is not a verified human insomnia susceptibility result."
+    },
+    {
+      "id": "DailyMed-R36-R37",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/",
+      "type": "label interpretation; own summary",
+      "summary": "Diazepam-related GABA inhibition and methadone mu-opioid agonism support a CNS-effect hypothesis. Class co-use warnings do not establish the mechanism of the reaction-time observation."
+    },
+    {
+      "id": "OpenTargets-snapshot-20261122",
+      "url": "https://platform.opentargets.org/",
+      "type": "own derived matrix",
+      "summary": "The four-gene, five-term matrix separates clinical/drug-source annotations from retained genetic or literature evidence. It is not a patient-level causal model or a whole-cohort actual-drug functional percentile."
+    }
+  ]
+}

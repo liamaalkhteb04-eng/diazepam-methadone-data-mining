@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "checked_files": 63,
+  "forbidden_raw_materials_or_archives": [],
+  "personal_absolute_path_hits": [],
+  "credential_pattern_hits": [],
+  "broken_relative_links": [],
+  "original_report_files_unchanged": true,
+  "source_inputs_are_public_copy_not_historical_original_request": true,
+  "new_Solar_calls": 0,
+  "git_initialized_when_audited": false
+}
