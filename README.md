@@ -2,7 +2,7 @@
 
 # Diazepam–Methadone Data Mining — 공개용 사본
 
-2026-12-02에 보완한 r13의 **최종 8쪽 보고서**와 공개 가능한 재현 자료입니다. [DOCX](report/Diazepam_Methadone_Data_Mining_Report.docx)와 PDF는 기존 최종 파일을 수정 없이 복사했습니다. **6쪽**에 CYP2C19 개인차 Figure4와 정신질환 세 사례 비교가 있습니다. 새 보고서 작성·Solar 호출은 하지 않았습니다.
+2026-12-02에 보완한 r13의 **최종 8쪽 보고서**와 공개 가능한 재현 자료입니다. [DOCX](report/Diazepam_Methadone_Data_Mining_Report.docx)와 PDF는 기존 최종 파일을 수정 없이 복사했습니다. **6쪽**에 CYP2C19 개인차 Figure4와 정신질환 세 사례 비교가 있습니다. 새 보고서 작성·Solar 호출은 하지 않았습니다. [비로그인 링크 확인](experiment/validation/anonymous_github_access.json)과 [새 clone의 오프라인 재현 검사](experiment/validation/anonymous_clone_reproduction.json)를 실제로 통과했습니다.
 
 ## 공개 범위
 
@@ -29,6 +29,11 @@
 | [report/generation/provenance.json](report/generation/provenance.json) | 과거 요청의 SHA256·모델·설정·실제 스킬 경로·생성 횟수 |
 
 ## 오프라인 재현
+
+```powershell
+git clone https://github.com/liamaalkhteb04-eng/diazepam-methadone-data-mining.git
+cd diazepam-methadone-data-mining
+```
 
 Python3.13과 [requirements.txt](requirements.txt)의 패키지가 필요합니다. 설치 시에만 패키지 저장소 접속이 필요합니다. PDF 조립에는 LibreOffice26.2.7.3 또는 호환 버전의 `soffice`/`soffice.com`을 PATH에 등록하세요. 설치 경로는 코드에 고정하지 않았습니다.
 

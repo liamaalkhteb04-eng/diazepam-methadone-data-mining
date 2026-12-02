@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "repository": "https://github.com/liamaalkhteb04-eng/diazepam-methadone-data-mining",
+  "anonymous_no_netrc_or_login": true,
+  "README_top_PDF_and_actual_skill_links_present": true,
+  "downloaded_PDF_and_skill_match_local_SHA256": true,
+  "checks": [
+    {
+      "name": "repository",
+      "url": "https://github.com/liamaalkhteb04-eng/diazepam-methadone-data-mining",
+      "status": 200,
+      "authorization_header_sent": false,
+      "HTTP_attempt_statuses": [
+        200
+      ]
+    },
+    {
+      "name": "README",
+      "url": "https://github.com/liamaalkhteb04-eng/diazepam-methadone-data-mining/blob/main/README.md",
+      "status": 200,
+      "authorization_header_sent": false,
+      "HTTP_attempt_statuses": [
+        200
+      ]
+    },
+    {
+      "name": "PDF_link",
+      "url": "https://github.com/liamaalkhteb04-eng/diazepam-methadone-data-mining/blob/main/report/Diazepam_Methadone_Data_Mining_Report.pdf",
+      "status": 200,
+      "authorization_header_sent": false,
+      "HTTP_attempt_statuses": [
+        200
+      ]
+    },
+    {
+      "name": "skill_link",
+      "url": "https://github.com/liamaalkhteb04-eng/diazepam-methadone-data-mining/blob/main/skill/r10/Solar_prompt.txt",
+      "status": 200,
+      "authorization_header_sent": false,
+      "HTTP_attempt_statuses": [
+        200
+      ]
+    },
+    {
+      "name": "PDF_download",
+      "url": "https://raw.githubusercontent.com/liamaalkhteb04-eng/diazepam-methadone-data-mining/main/report/Diazepam_Methadone_Data_Mining_Report.pdf",
+      "status": 200,
+      "authorization_header_sent": false,
+      "HTTP_attempt_statuses": [
+        200
+      ]
+    },
+    {
+      "name": "skill_download",
+      "url": "https://raw.githubusercontent.com/liamaalkhteb04-eng/diazepam-methadone-data-mining/main/skill/r10/Solar_prompt.txt",
+      "status": 200,
+      "authorization_header_sent": false,
+      "HTTP_attempt_statuses": [
+        200
+      ]
+    }
+  ],
+  "Solar_calls": 0
+}

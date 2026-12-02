@@ -8,7 +8,10 @@ The unchanged final reports contain8pages including references. Page6 contains t
 - [Clean public-folder recomputation and all8page comparison](public_clean_test.json)
 - [Public-release audit before Git initialization](public_release_audit.json)
 - [Abstract-duplicate, course-name and archive check before the first commit](duplicate_content_audit.json)
-- Anonymous GitHub access and clone checks are recorded after actual upload.
+- [Anonymous GitHub/README/PDF/actual-skill HTTP access](anonymous_github_access.json)
+- [Fresh anonymous clone and offline reproduction](anonymous_clone_reproduction.json)
+
+Anonymous repository, README, PDF and skill access returned HTTP200. The downloaded PDF and skill match local hashes. A fresh clone with credential helpers disabled successfully ran all three README offline commands while Python network connections and Desktop source access were blocked. All10checked artifacts match the original hashes, and the rebuilt8page PDF matches the unchanged final report in page text and rendered pixels, including Figure4 and the three psychiatric cases on page6. The tested code/data commit is recorded in the clone log; adding these validation records changes documentation only.
 
 Table1's full-inventory and extraction counts are saved verified aggregates. The workbook/list and unpublished course notice are absent. Public evidence summaries replace article abstracts; no participant-level files, article PDF, table image, original full request/input bundle or compressed source archive is included. The DOCX report is the only intentionally retained document archive and contains the already-approved report text and embedded final plots.
 

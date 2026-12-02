@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "repository": "https://github.com/liamaalkhteb04-eng/diazepam-methadone-data-mining.git",
+  "tested_code_data_commit": "95c93a1aae94d262c1f5871186a83bdf05743a9d",
+  "clone_without_credentials": true,
+  "fresh_clone_not_local_copy": true,
+  "offline_commands_after_clone": [
+    {
+      "command": "python -B experiment/reproduce.py",
+      "returncode": 0
+    },
+    {
+      "command": "python -B experiment/assemble_report.py --version v1 --output report/rebuilt",
+      "returncode": 0
+    },
+    {
+      "command": "python -B experiment/assemble_public_input.py",
+      "returncode": 0
+    }
+  ],
+  "desktop_originals_access_blocked": true,
+  "Python_network_blocked_during_reproduction": true,
+  "counts": {
+    "A_drugs": 59,
+    "B_drugs": 62,
+    "common_drugs": 23,
+    "pairs": 253,
+    "both_zero": 173,
+    "equal_positive": 13,
+    "changed": 67,
+    "increased": 29,
+    "decreased": 38
+  },
+  "all10artifact_hashes_match": true,
+  "pages": 8,
+  "page6_figure4_and_psychiatric_cases_reproduced": true,
+  "PDF_pages_equal": [
+    {
+      "page": 1,
+      "text_equal": true,
+      "pixels_equal": true
+    },
+    {
+      "page": 2,
+      "text_equal": true,
+      "pixels_equal": true
+    },
+    {
+      "page": 3,
+      "text_equal": true,
+      "pixels_equal": true
+    },
+    {
+      "page": 4,
+      "text_equal": true,
+      "pixels_equal": true
+    },
+    {
+      "page": 5,
+      "text_equal": true,
+      "pixels_equal": true
+    },
+    {
+      "page": 6,
+      "text_equal": true,
+      "pixels_equal": true
+    },
+    {
+      "page": 7,
+      "text_equal": true,
+      "pixels_equal": true
+    },
+    {
+      "page": 8,
+      "text_equal": true,
+      "pixels_equal": true
+    }
+  ],
+  "core_conclusions_checked_in_stored_response": true,
+  "new_Solar_calls": 0,
+  "later_verification_documentation_only_commit": "Code/data/report files stay unchanged when this log is added."
+}
